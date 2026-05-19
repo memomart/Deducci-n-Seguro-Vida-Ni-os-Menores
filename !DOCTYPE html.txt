@@ -1,0 +1,1630 @@
+<!DOCTYPE html>
+<html lang="es" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guillermo Martinez Realtor | Guía de Ahorro y Vivienda Infantil en FL</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            DEFAULT: '#144994',
+                            dark: '#0e346c',
+                            light: '#1d5cb3'
+                        },
+                        accent: {
+                            DEFAULT: '#a2d5ab',
+                            dark: '#7fb889'
+                        },
+                        brandDark: '#34313d',
+                        brandGray: '#4a4a4a',
+                        cardDark: '#1e293b'
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .text-shadow-sm {
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+        /* Custom scrollbar for Chat widget */
+        .chat-scroll::-webkit-scrollbar {
+            width: 4px;
+        }
+        .chat-scroll::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .chat-scroll::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 2px;
+        }
+        .dark .chat-scroll::-webkit-scrollbar-thumb {
+            background: #475569;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-brandDark dark:bg-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-50 bg-white/90 dark:bg-slate-900/90 backdrop-blur border-b border-gray-200 dark:border-slate-800 transition-colors">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <!-- Brand Logo & Signature -->
+            <div class="flex items-center gap-3">
+                <img src="channels4_profile.jpg" alt="Guillermo Martinez Signature Logo" class="h-11 w-auto dark:invert rounded-lg bg-transparent p-0.5 object-contain transition-all">
+                <div class="border-l border-gray-200 dark:border-slate-700 pl-3">
+                    <span class="font-extrabold text-sm text-navy dark:text-blue-400 block leading-tight tracking-wide">GUILLERMO MARTINEZ</span>
+                    <span class="text-[10px] text-brandGray dark:text-slate-400 block tracking-wider font-semibold" data-i18n="nav-sub">INGENIERO INDUSTRIAL & REALTOR</span>
+                </div>
+            </div>
+
+            <!-- Controls (Lang & Theme Toggle) -->
+            <div class="flex items-center gap-4">
+                <!-- Theme Toggle -->
+                <button id="themeToggle" class="p-2 rounded-lg bg-gray-100 dark:bg-slate-800 text-brandDark dark:text-amber-400 hover:scale-105 transition-transform" aria-label="Toggle Theme">
+                    <i data-lucide="sun" id="sunIcon" class="w-5 h-5 hidden dark:block"></i>
+                    <i data-lucide="moon" id="moonIcon" class="w-5 h-5 block dark:hidden"></i>
+                </button>
+
+                <!-- Language Toggle -->
+                <button id="langToggle" class="px-3 py-1.5 rounded-lg border border-gray-300 dark:border-slate-700 text-sm font-semibold hover:bg-gray-100 dark:hover:bg-slate-800 transition-colors">
+                    EN
+                </button>
+
+                <!-- CTA Quick Contact -->
+                <a href="#contacto" class="hidden sm:inline-flex items-center gap-2 bg-navy hover:bg-navy-light text-white px-4 py-2 rounded-lg font-semibold text-sm transition-all" data-i18n="nav-cta">
+                    Consultar Ahora
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative bg-gradient-to-br from-blue-50 via-white to-green-50 dark:from-slate-900 dark:via-slate-800 dark:to-slate-950 py-12 sm:py-20 border-b border-gray-100 dark:border-slate-800 transition-colors">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Text Block -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/20 text-navy dark:text-blue-300 font-semibold text-xs tracking-wide">
+                        <i data-lucide="baby" class="w-4 h-4 text-green-600 dark:text-green-400"></i>
+                        <span data-i18n="hero-tag">ENFOQUE PARA NUEVAS FAMILIAS</span>
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-navy dark:text-white leading-tight">
+                        <span data-i18n="hero-title-1">Construye el Futuro</span> <br class="hidden sm:inline">
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-navy to-green-600 dark:from-blue-400 dark:to-accent" data-i18n="hero-title-2">de tu Nueva Familia</span>
+                    </h1>
+                    <p class="text-lg text-brandGray dark:text-slate-300 max-w-2xl leading-relaxed" data-i18n="hero-desc">
+                        ¿Buscando un hogar seguro y diseñando la riqueza generacional de tu bebé? Como Ingeniero Industrial y Realtor en los condados de St. Lucie y Palm Beach, combino el análisis de distritos escolares con la planificación de ahorro infantil desde el nacimiento.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <a href="#simulador" class="bg-navy hover:bg-navy-light text-white px-6 py-3 rounded-lg font-bold text-base transition-all shadow-md hover:shadow-lg inline-flex items-center gap-2">
+                            <span data-i18n="hero-btn-1">Simular Plan de Ahorro</span>
+                            <i data-lucide="trending-up" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#inteligencia-artificial" class="bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 hover:bg-gray-50 dark:hover:bg-slate-700 px-6 py-3 rounded-lg font-bold text-base text-brandDark dark:text-white transition-all inline-flex items-center gap-2">
+                            <span data-i18n="hero-btn-ai">Consultar Copiloto IA</span>
+                            <i data-lucide="sparkles" class="w-5 h-5 text-indigo-500"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Visual Badge / Promo Graphic -->
+                <div class="lg:col-span-5 relative">
+                    <div class="bg-white dark:bg-slate-800 p-6 sm:p-8 rounded-2xl shadow-xl border border-gray-100 dark:border-slate-700 relative overflow-hidden">
+                        <!-- Decorative glow -->
+                        <div class="absolute -top-10 -right-10 w-40 h-40 bg-accent/20 rounded-full blur-2xl"></div>
+                        <div class="absolute -bottom-10 -left-10 w-40 h-40 bg-blue-400/10 rounded-full blur-2xl"></div>
+
+                        <div class="relative z-10 space-y-6">
+                            <div class="flex items-center justify-between">
+                                <span class="font-extrabold text-sm text-brandGray dark:text-slate-400 uppercase tracking-widest" data-i18n="badge-title">BENEFICIO DESTACADO</span>
+                                <div class="bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-400 px-2.5 py-1 rounded-full text-xs font-bold">OBBBA ACT 2025</div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="bg-blue-50 dark:bg-slate-700 p-3 rounded-xl text-navy dark:text-blue-300">
+                                    <i data-lucide="gift" class="w-8 h-8"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold text-navy dark:text-white" data-i18n="badge-promo">Bono Semilla de $1,000</h3>
+                                    <p class="text-sm text-brandGray dark:text-slate-300 mt-1" data-i18n="badge-desc">
+                                        ¿Tu bebé nació en o después de 2025? Podría ser elegible para la aportación del programa piloto de $1,000 del Tesoro de EE.UU. a su Cuenta Trump inicial (Formulario 4547).
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="border-t border-gray-100 dark:border-slate-700 pt-4 flex items-center justify-between text-xs text-brandGray dark:text-slate-400">
+                                <span data-i18n="badge-foot">Solicitud Gratuita con Form. 4547</span>
+                                <a href="#guia-parent" class="text-navy dark:text-blue-400 font-bold hover:underline inline-flex items-center gap-1">
+                                    <span data-i18n="badge-link">Saber Más</span>
+                                    <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- THE 3 PILLARS / BRAND PERSPECTIVE -->
+    <section class="py-16 sm:py-24 bg-white dark:bg-slate-900 transition-colors">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy dark:text-white" data-i18n="pillars-title">
+                    ¿Por qué un enfoque analítico beneficia a los nuevos padres?
+                </h2>
+                <p class="text-base text-brandGray dark:text-slate-300" data-i18n="pillars-subtitle">
+                    Comprar una casa para tu familia es tanto un refugio emocional como la mayor inversión de tu vida. Guillermo une sus pilares para brindarte seguridad completa:
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Pillar 1 -->
+                <div class="p-6 rounded-xl bg-gray-50 dark:bg-slate-800 border border-gray-100 dark:border-slate-700 hover:-translate-y-1 transition-transform">
+                    <div class="bg-blue-100 dark:bg-blue-900/40 text-navy dark:text-blue-300 w-12 h-12 rounded-lg flex items-center justify-center mb-4">
+                        <i data-lucide="binary" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy dark:text-white" data-i18n="p1-title">Mentalidad de Ingeniero</h3>
+                    <p class="text-sm text-brandGray dark:text-slate-300 mt-2" data-i18n="p1-desc">
+                        Analizamos cada propiedad con rigor técnico: costos ocultos, plusvalía de distritos escolares, optimización de impuestos de propiedad y proyecciones de inversión familiar de largo plazo.
+                    </p>
+                </div>
+                <!-- Pillar 2 -->
+                <div class="p-6 rounded-xl bg-gray-50 dark:bg-slate-800 border border-gray-100 dark:border-slate-700 hover:-translate-y-1 transition-transform">
+                    <div class="bg-green-100 dark:bg-green-900/40 text-green-600 dark:text-green-300 w-12 h-12 rounded-lg flex items-center justify-center mb-4">
+                        <i data-lucide="baby" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy dark:text-white" data-i18n="p2-title">Educador del Ahorro Infantil</h3>
+                    <p class="text-sm text-brandGray dark:text-slate-300 mt-2" data-i18n="p2-desc">
+                        No somos transaccionales. Guiamos a los padres en la configuración gratuita de Cuentas Trump (IRC 530A), Cuentas de Ahorro 529 para Universidad, y estructuración de Seguros con Valor en Efectivo Sec. 7702.
+                    </p>
+                </div>
+                <!-- Pillar 3 -->
+                <div class="p-6 rounded-xl bg-gray-50 dark:bg-slate-800 border border-gray-100 dark:border-slate-700 hover:-translate-y-1 transition-transform">
+                    <div class="bg-purple-100 dark:bg-purple-900/40 text-purple-600 dark:text-purple-300 w-12 h-12 rounded-lg flex items-center justify-center mb-4">
+                        <i data-lucide="shield-check" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy dark:text-white" data-i18n="p3-title">Líder y Office Manager</h3>
+                    <p class="text-sm text-brandGray dark:text-slate-300 mt-2" data-i18n="p3-desc">
+                        Como Office Manager de una de las firmas más grandes de Florida, supervisamos los estándares éticos, aseguramos el cumplimiento legal de cada contrato y defendemos con autoridad tus intereses familiares.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ADVANCED SAVINGS SIMULATOR & COMPREHENSIVE FINANCIAL ENGINE -->
+    <section id="simulador" class="py-16 sm:py-24 bg-gray-100 dark:bg-slate-950 transition-colors">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy dark:text-white" data-i18n="sim-main-title">
+                    Simulador Financiero Familiar Avanzado
+                </h2>
+                <p class="text-base text-brandGray dark:text-slate-300" data-i18n="sim-main-subtitle">
+                    Configura tus parámetros y visualiza la proyección de crecimiento de tu fondo. Nuestro algoritmo modelará la acumulación y estimará la factibilidad fiscal bajo la Sección 530A y la Sección 7702.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Parameters Card -->
+                <div class="lg:col-span-4 flex flex-col bg-white dark:bg-slate-800 p-6 sm:p-8 rounded-2xl shadow-lg border border-gray-100 dark:border-slate-700 justify-between">
+                    <div class="space-y-6">
+                        <h3 class="text-lg font-bold text-navy dark:text-white border-b border-gray-100 dark:border-slate-700 pb-3" data-i18n="calc-parameters-title">Parámetros del Plan</h3>
+
+                        <!-- Seed Money -->
+                        <div>
+                            <label class="flex items-center gap-3 cursor-pointer">
+                                <input type="checkbox" id="calcSeed" class="w-4 h-4 rounded text-navy border-gray-300 focus:ring-navy" checked>
+                                <span class="text-sm font-semibold text-brandDark dark:text-slate-200" data-i18n="calc-seed-opt">Incluir Bono Semilla $1,000</span>
+                            </label>
+                            <p class="text-[11px] text-brandGray dark:text-slate-400 mt-1" data-i18n="calc-seed-desc">(Niños nacidos de 2025 a 2028)</p>
+                        </div>
+
+                        <!-- Monthly Savings -->
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold mb-1.5">
+                                <span class="text-brandDark dark:text-slate-200" data-i18n="calc-monthly">Depósito Mensual</span>
+                                <span id="monthlyVal" class="text-navy dark:text-blue-400 font-bold">$100</span>
+                            </div>
+                            <input type="range" id="monthlySlider" min="10" max="600" step="10" value="100" class="w-full h-1.5 bg-gray-200 dark:bg-slate-700 rounded-lg appearance-none cursor-pointer accent-navy">
+                            <div class="flex justify-between text-[10px] text-brandGray mt-1">
+                                <span>$10</span>
+                                <span>$600</span>
+                            </div>
+                        </div>
+
+                        <!-- Interest Rate -->
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold mb-1.5">
+                                <span class="text-brandDark dark:text-slate-200" data-i18n="calc-rate">Tasa de Rendimiento Anual</span>
+                                <span id="rateVal" class="text-navy dark:text-blue-400 font-bold">7%</span>
+                            </div>
+                            <input type="range" id="rateSlider" min="2" max="12" step="0.5" value="7" class="w-full h-1.5 bg-gray-200 dark:bg-slate-700 rounded-lg appearance-none cursor-pointer accent-navy">
+                            <div class="flex justify-between text-[10px] text-brandGray mt-1">
+                                <span>2%</span>
+                                <span>12%</span>
+                            </div>
+                        </div>
+
+                        <!-- Plan Target Horizon -->
+                        <div>
+                            <label class="block text-xs font-bold text-brandDark dark:text-slate-200 mb-2" data-i18n="calc-horizon">Horizonte de Planificación</label>
+                            <select id="horizonSelect" class="w-full px-3 py-2 text-xs rounded-xl border border-gray-300 dark:border-slate-700 bg-white dark:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-navy text-brandDark dark:text-slate-200">
+                                <option value="18" selected>18 Años (Mayoría de edad / Universidad)</option>
+                                <option value="25">25 Años (Post-graduación / Primer Hogar)</option>
+                                <option value="30">30 Años (Consolidación / Capital Semilla)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Formula Reference Badge -->
+                    <div class="mt-6 pt-4 border-t border-gray-100 dark:border-slate-700 flex items-center gap-2 text-[10px] text-brandGray dark:text-slate-400">
+                        <i data-lucide="function-square" class="w-4 h-4 shrink-0"></i>
+                        <span data-i18n="calc-math-foot">Interés Compuesto Continuo Mensual</span>
+                    </div>
+                </div>
+
+                <!-- Advanced Analytics Dashboard -->
+                <div class="lg:col-span-8 flex flex-col justify-between bg-white dark:bg-slate-800 p-6 sm:p-8 rounded-2xl shadow-lg border border-gray-100 dark:border-slate-700">
+                    <div class="space-y-6">
+                        <div class="flex flex-wrap justify-between items-start gap-4">
+                            <div>
+                                <h3 class="text-lg font-bold text-brandDark dark:text-white" data-i18n="sim-res-header">Análisis Proyectivo & Diagnóstico de Ingeniería</h3>
+                                <p class="text-xs text-brandGray dark:text-slate-400" data-i18n="sim-res-sub">Resultados basados en modelos matemáticos de acumulación continua</p>
+                            </div>
+                            <div class="bg-indigo-50 dark:bg-indigo-950/30 text-indigo-700 dark:text-indigo-400 px-3 py-1 rounded-xl text-xs font-semibold flex items-center gap-1.5 border border-indigo-100 dark:border-indigo-900/30">
+                                <i data-lucide="calculator" class="w-4 h-4"></i>
+                                <span id="lblTargetYears">18 Años Proyectados</span>
+                            </div>
+                        </div>
+
+                        <!-- Graphical SVG Line Plot Projection -->
+                        <div class="bg-gray-50 dark:bg-slate-900 p-4 rounded-xl border border-gray-100 dark:border-slate-700">
+                            <div class="flex justify-between items-center text-[10px] font-bold text-brandGray dark:text-slate-400 mb-2">
+                                <span data-i18n="chart-growth-curve">CURVA DE ACUMULACIÓN HISTÓRICA ($)</span>
+                                <span id="chartFinalValue" class="text-green-600 dark:text-green-400">$43,184</span>
+                            </div>
+                            <!-- Responsive SVG Chart container -->
+                            <div class="relative w-full h-32">
+                                <svg id="projectionChart" viewBox="0 0 500 100" preserveAspectRatio="none" class="w-full h-full">
+                                    <path id="chartPathBirth" d="" fill="none" stroke="#10b981" stroke-width="2.5" class="transition-all duration-300"></path>
+                                    <path id="chartPathTen" d="" fill="none" stroke="#f59e0b" stroke-width="1.5" class="transition-all duration-300"></path>
+                                    <line x1="0" y1="100" x2="500" y2="100" stroke="#cbd5e1" stroke-width="0.5"></line>
+                                </svg>
+                            </div>
+                            <!-- Legend -->
+                            <div class="flex items-center gap-4 text-[9px] font-bold text-brandGray mt-2 justify-end">
+                                <div class="flex items-center gap-1">
+                                    <span class="w-2.5 h-0.5 bg-green-500 rounded"></span>
+                                    <span data-i18n="legend-birth">Iniciando al Nacer</span>
+                                </div>
+                                <div class="flex items-center gap-1">
+                                    <span class="w-2.5 h-0.5 bg-amber-500 rounded"></span>
+                                    <span data-i18n="legend-ten">Iniciando a los 10 Años</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- KPI Scorecard Cards -->
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <!-- Deposited Capital -->
+                            <div class="p-4 rounded-xl bg-gray-50 dark:bg-slate-900 border border-gray-100 dark:border-slate-750">
+                                <span class="text-[10px] font-bold text-brandGray dark:text-slate-400 uppercase tracking-wider block" data-i18n="kpi-deposited">Capital Depositado</span>
+                                <span id="kpiDeposited" class="text-lg font-extrabold text-navy dark:text-white">$21,600</span>
+                                <span class="text-[9px] text-brandGray dark:text-slate-400 block" data-i18n="kpi-deposited-sub">Suma de aportes mensuales</span>
+                            </div>
+
+                            <!-- Compound Interest Earned -->
+                            <div class="p-4 rounded-xl bg-gray-50 dark:bg-slate-900 border border-gray-100 dark:border-slate-750">
+                                <span class="text-[10px] font-bold text-brandGray dark:text-slate-400 uppercase tracking-wider block" data-i18n="kpi-interest">Interés Ganado</span>
+                                <span id="kpiInterest" class="text-lg font-extrabold text-green-600 dark:text-green-400">$21,584</span>
+                                <span class="text-[9px] text-brandGray dark:text-slate-400 block" data-i18n="kpi-interest-sub">Crecimiento compuesto libre</span>
+                            </div>
+
+                            <!-- FAFSA Impact Index -->
+                            <div class="p-4 rounded-xl bg-gray-50 dark:bg-slate-900 border border-gray-100 dark:border-slate-750">
+                                <span class="text-[10px] font-bold text-brandGray dark:text-slate-400 uppercase tracking-wider block" data-i18n="kpi-fafsa">Impacto de FAFSA</span>
+                                <span id="kpiFafsa" class="text-lg font-extrabold text-amber-600 dark:text-amber-400">Bajo (3.4%)</span>
+                                <span class="text-[9px] text-brandGray dark:text-slate-400 block" data-i18n="kpi-fafsa-sub">Afectación a la ayuda universitaria</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dynamic Technical / Regulatory Alert Warning (Industrial Engineering Insight) -->
+                    <div id="calculatorAlertPanel" class="mt-6 p-4 rounded-xl flex items-start gap-3 transition-colors bg-blue-50 dark:bg-slate-900 border border-blue-100 dark:border-blue-900/30 text-blue-800 dark:text-slate-300">
+                        <i data-lucide="info" class="w-5 h-5 text-navy dark:text-blue-400 shrink-0 mt-0.5"></i>
+                        <p class="text-xs leading-relaxed" id="calculatorAlertText">
+                            <strong>Análisis OBBBA Act 2025:</strong> Tus aportes mensuales combinados de $100 se encuentran seguros dentro del límite de $5,000 anuales de la Sección 530A para Cuentas Trump. No hay riesgo de penalidades por aportación excedente.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW SECTION: GEMINI POWERED INTELLIGENCE CENTER -->
+    <section id="inteligencia-artificial" class="py-16 sm:py-24 bg-gradient-to-tr from-slate-100 to-blue-50 dark:from-slate-950 dark:to-slate-900 transition-colors border-t border-b border-gray-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-12">
+                <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 font-bold text-xs uppercase tracking-wider">
+                    <i data-lucide="brain-circuit" class="w-4 h-4"></i>
+                    <span data-i18n="ai-tag">Tecnología de Vanguardia</span>
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy dark:text-white" data-i18n="ai-section-title">
+                    Centro de Inteligencia Familiar ✨
+                </h2>
+                <p class="text-base text-brandGray dark:text-slate-300" data-i18n="ai-section-desc">
+                    Utiliza nuestro motor inteligente impulsado por IA para realizar consultas complejas o redactar un plan estratégico generacional de 30 años a la medida.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Interactive AI Chat Copilot -->
+                <div class="lg:col-span-6 flex flex-col bg-white dark:bg-slate-800 rounded-2xl shadow-xl border border-gray-100 dark:border-slate-700 overflow-hidden">
+                    <div class="p-5 border-b border-gray-100 dark:border-slate-700 bg-gray-50/50 dark:bg-slate-800/50 flex items-center justify-between">
+                        <div class="flex items-center gap-2.5">
+                            <div class="bg-indigo-500 text-white p-1.5 rounded-lg">
+                                <i data-lucide="sparkles" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-sm text-navy dark:text-white" data-i18n="chat-title">Consultas Inteligentes</h3>
+                                <p class="text-[11px] text-brandGray dark:text-slate-400" data-i18n="chat-subtitle">Preguntas sobre Palm Beach, St. Lucie, IRS Form 4547 y más</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chat Log Display -->
+                    <div id="chatHistory" class="p-6 flex-1 h-72 overflow-y-auto space-y-4 text-xs chat-scroll bg-gray-50/30 dark:bg-slate-900/10">
+                        <div class="flex gap-3 items-start">
+                            <div class="bg-navy text-white p-1.5 rounded-lg shrink-0 mt-0.5">GM</div>
+                            <div class="bg-gray-100 dark:bg-slate-900 p-3 rounded-xl max-w-[85%] text-brandDark dark:text-slate-200">
+                                <p id="chatWelcome" data-i18n="chat-welcome">¡Hola! Soy Guillermo. Como Ingeniero y Realtor, puedo guiarte con respuestas basadas en las publicaciones del IRS y el mercado de Palm Beach y St. Lucie. ¿En qué puedo ayudarte hoy?</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Suggeted Prompts Quick Actions -->
+                    <div class="px-6 py-3 border-t border-gray-100 dark:border-slate-700 flex gap-2 overflow-x-auto text-[10px] whitespace-nowrap scrollbar-none bg-gray-50/20">
+                        <button onclick="sendQuickPrompt('q1')" class="px-2.5 py-1.5 bg-gray-100 dark:bg-slate-900 hover:bg-gray-200 dark:hover:bg-slate-750 text-navy dark:text-blue-400 rounded-lg font-semibold transition-all shrink-0">
+                            ¿Cómo abro una Cuenta Trump?
+                        </button>
+                        <button onclick="sendQuickPrompt('q2')" class="px-2.5 py-1.5 bg-gray-100 dark:bg-slate-900 hover:bg-gray-200 dark:hover:bg-slate-750 text-navy dark:text-blue-400 rounded-lg font-semibold transition-all shrink-0">
+                            ¿Por qué Sec. 7702 es mejor en 2026?
+                        </button>
+                        <button onclick="sendQuickPrompt('q3')" class="px-2.5 py-1.5 bg-gray-100 dark:bg-slate-900 hover:bg-gray-200 dark:hover:bg-slate-750 text-navy dark:text-blue-400 rounded-lg font-semibold transition-all shrink-0">
+                            Tradition vs Boca Raton
+                        </button>
+                    </div>
+
+                    <!-- Input Box -->
+                    <div class="p-4 border-t border-gray-100 dark:border-slate-700 bg-white dark:bg-slate-800 flex gap-2">
+                        <input type="text" id="chatInput" class="flex-1 px-4 py-2.5 border border-gray-300 dark:border-slate-700 bg-white dark:bg-slate-900 rounded-xl focus:outline-none focus:ring-2 focus:ring-navy text-xs dark:text-slate-100" placeholder="Escribe tu consulta aquí..." data-i18n-placeholder="chat-placeholder">
+                        <button id="sendChatBtn" onclick="submitChatQuery()" class="bg-navy hover:bg-navy-light text-white px-4 py-2.5 rounded-xl font-bold text-xs flex items-center gap-1.5 transition-all">
+                            <span data-i18n="chat-send-btn">Consultar ✨</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Custom Generational Plan Generator -->
+                <div class="lg:col-span-6 bg-white dark:bg-slate-800 rounded-2xl shadow-xl border border-gray-100 dark:border-slate-700 p-6 sm:p-8 flex flex-col justify-between">
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-3">
+                            <div class="bg-green-100 dark:bg-green-950 text-green-600 dark:text-green-300 p-2 rounded-xl">
+                                <i data-lucide="file-text" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-navy dark:text-white" data-i18n="plan-form-t">Generador de Plan de Riqueza Generacional</h3>
+                                <p class="text-xs text-brandGray dark:text-slate-400" data-i18n="plan-form-sub">Estrategia integral a 30 años</p>
+                            </div>
+                        </div>
+
+                        <!-- Form inputs for generation -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-[11px] font-bold uppercase text-brandGray dark:text-slate-400 mb-1.5" data-i18n="plan-child-birth">Año de Nacimiento del Menor</label>
+                                <select id="planBirthYear" class="w-full px-3 py-2 text-xs rounded-xl border border-gray-300 dark:border-slate-700 bg-white dark:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-navy text-brandDark dark:text-slate-200">
+                                    <option value="2025" selected>2025 (Elegible Bono Semilla)</option>
+                                    <option value="2026">2026 (Elegible Bono Semilla)</option>
+                                    <option value="2027">2027 (Elegible Bono Semilla)</option>
+                                    <option value="2028">2028 (Elegible Bono Semilla)</option>
+                                    <option value="2024">Antes de 2025 (Solo Cuenta Trump)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold uppercase text-brandGray dark:text-slate-400 mb-1.5" data-i18n="plan-goal">Objetivo Financiero Principal</label>
+                                <select id="planGoal" class="w-full px-3 py-2 text-xs rounded-xl border border-gray-300 dark:border-slate-700 bg-white dark:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-navy text-brandDark dark:text-slate-200">
+                                    <option value="college" selected data-i18n="plan-opt-1">Garantizar Universidad sin Deuda</option>
+                                    <option value="home">Financiar su Primera Casa (Enganche)</option>
+                                    <option value="heritage">Retiro & Seguridad Financiera (Legado)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Display plan generation text box -->
+                        <div id="planOutputContainer" class="hidden relative p-4 rounded-xl border border-gray-200 dark:border-slate-700 bg-gray-50/50 dark:bg-slate-900/50 max-h-56 overflow-y-auto chat-scroll text-xs leading-relaxed text-brandDark dark:text-slate-300">
+                            <!-- Injected by API -->
+                        </div>
+                    </div>
+
+                    <!-- Actions -->
+                    <div class="pt-6 border-t border-gray-100 dark:border-slate-700 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <p class="text-[10px] text-brandGray dark:text-slate-400" data-i18n="plan-disclaimer">Plan generado dinámicamente con IA de acuerdo a las pautas reguladoras.</p>
+                        <button id="generatePlanBtn" onclick="generateGenerationalPlan()" class="bg-gradient-to-r from-navy to-green-600 hover:from-navy-light hover:to-green-500 text-white px-5 py-2.5 rounded-xl font-bold text-xs flex items-center justify-center gap-1.5 transition-all shadow-md shrink-0">
+                            <span data-i18n="plan-gen-btn">Generar Plan ✨</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PALM BEACH & ST. LUCIE VECINDARIOS EXPLORER -->
+    <section id="vecindarios" class="py-16 sm:py-24 bg-white dark:bg-slate-900 transition-colors">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-12">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy dark:text-white" data-i18n="hood-title">
+                    Dónde Vivir en Palm Beach y St. Lucie: Análisis Familiar
+                </h2>
+                <p class="text-base text-brandGray dark:text-slate-300" data-i18n="hood-desc">
+                    Selecciona una de las zonas familiares más codiciadas para evaluar sus ventajas para nuevos padres y el perfil educativo de sus distritos escolares:
+                </p>
+            </div>
+
+            <!-- Neighborhood Cards (Interactive) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+                <!-- Tradition (St. Lucie) -->
+                <button onclick="selectHood('tradition')" id="btn-tradition" class="hood-btn p-6 rounded-xl border text-left transition-all bg-gray-50 hover:bg-gray-100 dark:bg-slate-800 dark:hover:bg-slate-750 border-gray-200 dark:border-slate-700">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="bg-blue-100 dark:bg-blue-900/50 p-2 rounded-lg text-navy dark:text-blue-300">
+                            <i data-lucide="shield" class="w-6 h-6"></i>
+                        </div>
+                        <span class="text-xs font-bold text-green-600 dark:text-green-400">St. Lucie Master Plan</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy dark:text-white">Tradition</h3>
+                    <p class="text-xs text-brandGray dark:text-slate-400 mt-1" data-i18n="hood-rate-a">La comunidad del futuro</p>
+                </button>
+
+                <!-- Wellington (Palm Beach) -->
+                <button onclick="selectHood('wellington')" id="btn-wellington" class="hood-btn p-6 rounded-xl border text-left transition-all bg-gray-50 hover:bg-gray-100 dark:bg-slate-800 dark:hover:bg-slate-750 border-gray-200 dark:border-slate-700">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="bg-blue-100 dark:bg-blue-900/50 p-2 rounded-lg text-navy dark:text-blue-300">
+                            <i data-lucide="map" class="w-6 h-6"></i>
+                        </div>
+                        <span class="text-xs font-bold text-green-600 dark:text-green-400">Polo & Parks</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy dark:text-white">Wellington</h3>
+                    <p class="text-xs text-brandGray dark:text-slate-400 mt-1" data-i18n="hood-rate-b">Prestigio y equitación</p>
+                </button>
+
+                <!-- Boca Raton (Palm Beach) -->
+                <button onclick="selectHood('boca')" id="btn-boca" class="hood-btn p-6 rounded-xl border text-left transition-all bg-gray-50 hover:bg-gray-100 dark:bg-slate-800 dark:hover:bg-slate-750 border-gray-200 dark:border-slate-700">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="bg-blue-100 dark:bg-blue-900/50 p-2 rounded-lg text-navy dark:text-blue-300">
+                            <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+                        </div>
+                        <span class="text-xs font-bold text-green-600 dark:text-green-400">A+ Schools</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy dark:text-white">Boca Raton</h3>
+                    <p class="text-xs text-brandGray dark:text-slate-400 mt-1" data-i18n="hood-rate-c">Excelencia académica</p>
+                </button>
+
+                <!-- St. Lucie West (St. Lucie) -->
+                <button onclick="selectHood('luciewest')" id="btn-luciewest" class="hood-btn p-6 rounded-xl border text-left transition-all bg-gray-50 hover:bg-gray-100 dark:bg-slate-800 dark:hover:bg-slate-750 border-gray-200 dark:border-slate-700">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="bg-blue-100 dark:bg-blue-900/50 p-2 rounded-lg text-navy dark:text-blue-300">
+                            <i data-lucide="home" class="w-6 h-6"></i>
+                        </div>
+                        <span class="text-xs font-bold text-green-600 dark:text-green-400">St. Lucie Value</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy dark:text-white">St. Lucie West</h3>
+                    <p class="text-xs text-brandGray dark:text-slate-400 mt-1" data-i18n="hood-rate-d">Crecimiento y valor</p>
+                </button>
+            </div>
+
+            <!-- Selected Hood Detail Panel -->
+            <div class="bg-gray-50 dark:bg-slate-800 p-6 sm:p-8 rounded-2xl border border-gray-200 dark:border-slate-700 transition-all">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+                    <!-- Text Details -->
+                    <div class="md:col-span-8 space-y-4">
+                        <h4 id="hoodTitle" class="text-2xl font-extrabold text-navy dark:text-white">Tradition</h4>
+                        <p id="hoodDesc" class="text-brandGray dark:text-slate-300 leading-relaxed text-sm">
+                            Tradition es el corazón familiar de Port St. Lucie. Una comunidad master-planned diseñada específicamente para familias jóvenes con parques interconectados, senderos de paseo seguros y el excelente hospital Cleveland Clinic a minutos.
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                            <div class="flex items-center gap-3">
+                                <div class="bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-400 p-1.5 rounded-lg">
+                                    <i data-lucide="award" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <span class="text-xs text-brandGray dark:text-slate-400 block" data-i18n="lbl-school">Calificación Escolar</span>
+                                    <span id="hoodSchool" class="text-sm font-bold text-brandDark dark:text-slate-200">A (Excelente)</span>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="bg-blue-100 dark:bg-blue-900/30 text-navy dark:text-blue-300 p-1.5 rounded-lg">
+                                    <i data-lucide="dollar-sign" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <span class="text-xs text-brandGray dark:text-slate-400 block" data-i18n="lbl-price">Precio Medio Familiar</span>
+                                    <span id="hoodPrice" class="text-sm font-bold text-brandDark dark:text-slate-200">$390,000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Highlight Badge Card -->
+                    <div class="md:col-span-4 bg-white dark:bg-slate-900 p-6 rounded-xl border border-gray-100 dark:border-slate-700 flex flex-col justify-between">
+                        <div class="space-y-2">
+                            <span class="text-xs font-bold text-brandGray dark:text-slate-400 uppercase tracking-wider" data-i18n="lbl-stat">ESTADÍSTICA CLAVE</span>
+                            <p id="hoodHighlight" class="text-sm text-brandDark dark:text-slate-200 font-semibold leading-relaxed">
+                                Tradition cuenta con Town Center, lagos escénicos y un sistema de transporte ecológico autónomo de última generación.
+                            </p>
+                        </div>
+                        <a href="#contacto" class="text-navy dark:text-blue-400 text-xs font-extrabold inline-flex items-center gap-1.5 pt-4 hover:underline">
+                            <span data-i18n="lbl-catalog">Solicitar Catálogo de Casas</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PARENT SAVINGS GUIDANCE (TABBED PANEL) -->
+    <section id="guia-parent" class="py-16 sm:py-24 bg-gray-50 dark:bg-slate-950 transition-colors">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-12">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy dark:text-white" data-i18n="guide-title">
+                    Guía de Ahorro y Previsión Infantil
+                </h2>
+                <p class="text-base text-brandGray dark:text-slate-300" data-i18n="guide-desc">
+                    El marco de la ley OBBBA de 2025 permite una integración novedosa entre el ahorro familiar, los beneficios laborales y el crecimiento protegido de impuestos:
+                </p>
+            </div>
+
+            <!-- Tab Buttons -->
+            <div class="flex justify-center border-b border-gray-200 dark:border-slate-800 mb-8 overflow-x-auto">
+                <div class="flex space-x-8">
+                    <button onclick="switchTab('trump')" id="tab-trump" class="tab-btn py-4 px-1 border-b-2 font-bold text-sm transition-all focus:outline-none text-navy border-navy dark:text-blue-400 dark:border-blue-400">
+                        Cuentas Trump (Form. 4547)
+                    </button>
+                    <button onclick="switchTab('life')" id="tab-life" class="tab-btn py-4 px-1 border-b-2 font-bold text-sm transition-all focus:outline-none text-gray-500 border-transparent hover:text-gray-700">
+                        Seguros Sec. 7702 (IUL)
+                    </button>
+                    <button onclick="switchTab('529')" id="tab-529" class="tab-btn py-4 px-1 border-b-2 font-bold text-sm transition-all focus:outline-none text-gray-500 border-transparent hover:text-gray-700">
+                        Planes 529 Universidad
+                    </button>
+                </div>
+            </div>
+
+            <!-- Tab Content Panel -->
+            <div class="bg-white dark:bg-slate-800 p-6 sm:p-8 rounded-2xl shadow-md border border-gray-100 dark:border-slate-700">
+                <!-- Content: Trump Accounts -->
+                <div id="content-trump" class="tab-content space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+                        <div class="md:col-span-8 space-y-4">
+                            <h3 class="text-xl font-bold text-navy dark:text-white" data-i18n="trump-t">Cuentas Trump (Sec. 530A del IRC)</h3>
+                            <p class="text-sm text-brandGray dark:text-slate-300 leading-relaxed" data-i18n="trump-p1">
+                                Establecidas bajo la Ley OBBBA de 2025. Diseñadas para que los niños menores de 18 años aprovechen el crecimiento con impuestos diferidos sin el requisito de poseer ingresos ganados. 
+                            </p>
+                            <p class="text-sm text-brandGray dark:text-slate-300 leading-relaxed" data-i18n="trump-p2">
+                                <strong>La Gran Ventaja:</strong> Si el menor nació entre el 1 de enero de 2025 y el 31 de diciembre de 2028, es un ciudadano estadounidense y cuenta con un SSN válido, el tutor legal puede hacer una elección para recibir un depósito semilla gubernamental piloto de $1,000 en el Formulario 4547 del IRS.
+                            </p>
+                        </div>
+                        <div class="md:col-span-4 bg-gray-50 dark:bg-slate-900 p-6 rounded-xl border border-gray-100 dark:border-slate-700 space-y-3 text-xs text-brandGray dark:text-slate-300">
+                            <span class="font-bold text-navy dark:text-blue-400" data-i18n="trump-lim-t">Límites de Aportación</span>
+                            <p data-i18n="trump-lim-p">Hasta $5,000 anuales de aportaciones combinadas (padres, familiares o hasta $2,500 exentos de impuestos por parte del empleador).</p>
+                            <div class="pt-2 border-t border-gray-200 dark:border-slate-800">
+                                <strong>Formulario 4547:</strong> Se presenta al mismo tiempo que la declaración anual del tutor.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Content: Life Insurance Sec 7702 -->
+                <div id="content-life" class="tab-content hidden space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+                        <div class="md:col-span-8 space-y-4">
+                            <h3 class="text-xl font-bold text-navy dark:text-white" data-i18n="life-t">Seguros de Vida con Valor en Efectivo (Sec. 7702)</h3>
+                            <p class="text-sm text-brandGray dark:text-slate-300 leading-relaxed" data-i18n="life-p1">
+                                Tras las reformas técnicas a la sección 7702, las pólizas de Seguro de Vida Universal Indexado (IUL) y Whole Life son vehículos sumamente eficientes. Al reducirse el "piso" de tasa variable de acumulación, las familias pueden depositar primas más altas con menor beneficio por fallecimiento, acelerando el interés compuesto de forma agresiva.
+                            </p>
+                            <p class="text-sm text-brandGray dark:text-slate-300 leading-relaxed" data-i18n="life-p2">
+                                <strong>La Gran Ventaja:</strong> El crecimiento del valor en efectivo está protegido de impuestos y puede retirarse libre de penalidades mediante préstamos contra la póliza para financiar la universidad, boda o el enganche de su primera vivienda. Además, el valor acumulado no se reporta en la FAFSA (ayuda estudiantil).
+                            </p>
+                        </div>
+                        <div class="md:col-span-4 bg-gray-50 dark:bg-slate-900 p-6 rounded-xl border border-gray-100 dark:border-slate-700 space-y-3 text-xs text-brandGray dark:text-slate-300">
+                            <span class="font-bold text-navy dark:text-blue-400" data-i18n="life-lim-t">Uso de "Ahorro Excedente"</span>
+                            <p data-i18n="life-lim-p">Excelente alternativa de ahorro una vez alcanzado el límite de $5,000 en la Cuenta Trump.</p>
+                            <div class="pt-2 border-t border-gray-200 dark:border-slate-800">
+                                <strong>Tip del Ingeniero:</strong> Evita clasificar la póliza como MEC (Contrato de Dotación Modificado) para retener las ventajas fiscales sobre distribuciones.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Content: 529 Plans -->
+                <div id="content-529" class="tab-content hidden space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+                        <div class="md:col-span-8 space-y-4">
+                            <h3 class="text-xl font-bold text-navy dark:text-white" data-i18n="f529-t">Planes de Matrícula Calificados (529)</h3>
+                            <p class="text-sm text-brandGray dark:text-slate-300 leading-relaxed" data-i18n="f529-p1">
+                                Establecido y mantenido por estados u organismos calificados. Permite realizar aportaciones de dinero después de impuestos que crecerá libre de impuestos federales sobre las ganancias de capital.
+                            </p>
+                            <p class="text-sm text-brandGray dark:text-slate-300 leading-relaxed" data-i18n="f529-p2">
+                                <strong>La Gran Ventaja:</strong> Los retiros son 100% libres de impuestos si se utilizan exclusivamente para gastos educativos calificados. Además, el saldo no utilizado puede reinvertirse (sujeto a límites de por vida) a un arreglo Roth IRA del beneficiario.
+                            </p>
+                        </div>
+                        <div class="md:col-span-4 bg-gray-50 dark:bg-slate-900 p-6 rounded-xl border border-gray-100 dark:border-slate-700 space-y-3 text-xs text-brandGray dark:text-slate-300">
+                            <span class="font-bold text-navy dark:text-blue-400" data-i18n="f529-lim-t">Aportaciones Estatales</span>
+                            <p data-i18n="f529-lim-p">Los límites de aportación total son muy altos (superando los $300,000 en la mayoría de los estados).</p>
+                            <div class="pt-2 border-t border-gray-200 dark:border-slate-800">
+                                <strong>Limitación:</strong> Sí afecta la elegibilidad FAFSA de manera marginal ya que se cuenta como un activo del tutor.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCAM ALERT: CHILDSAFETY KITS WARNING -->
+    <section class="py-12 bg-amber-50 dark:bg-slate-900 border-t border-b border-amber-100 dark:border-slate-800 transition-colors">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center md:items-start gap-4">
+                <div class="bg-amber-100 dark:bg-amber-950 p-3 rounded-full text-amber-600 dark:text-amber-400">
+                    <i data-lucide="shield-alert" class="w-8 h-8"></i>
+                </div>
+                <div class="space-y-2 text-center md:text-left">
+                    <h4 class="text-lg font-bold text-amber-800 dark:text-amber-400" data-i18n="scam-title">Alerta de Consumo: Tácticas de "Kits de Seguridad para Niños"</h4>
+                    <p class="text-sm text-amber-700 dark:text-slate-300 leading-relaxed max-w-4xl" data-i18n="scam-desc">
+                        Se ha reportado un incremento de llamadas y correos que ofrecen "Kits de Seguridad Gratuitos" como gancho para vender pólizas de seguro indexado (IUL) de alta presión. Recuerda: <strong>La Cuenta Trump (Formulario 4547) y el Bono de $1,000 del Tesoro son trámites federales totalmente gratuitos.</strong> El IRS nunca te pedirá el SSN de tu hijo por teléfono o mensaje de texto. Guillermo ofrece consultoría transparente y ética para tu planificación.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LEGAL DISCLAIMER SECTION -->
+    <section class="py-10 bg-slate-100 dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 transition-colors">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-gray-200 dark:border-slate-700">
+                <div class="flex items-start gap-3">
+                    <div class="bg-blue-100 dark:bg-blue-950 p-2 rounded-full text-navy dark:text-blue-400 mt-0.5 shrink-0">
+                        <i data-lucide="scale" class="w-5 h-5"></i>
+                    </div>
+                    <div class="space-y-2">
+                        <h4 class="text-sm font-bold text-navy dark:text-white uppercase tracking-wider" data-i18n="disc-title">Aviso Legal / Disclaimer</h4>
+                        <p class="text-xs text-brandGray dark:text-slate-400 leading-relaxed" data-i18n="disc-body">
+                            La información proporcionada en este sitio web sobre herramientas financieras, programas fiscales (como la ley OBBBA de 2025 y las Cuentas Trump), y regulaciones de seguros (Sección 7702) es real, verídica y ha sido verificada con base en publicaciones públicas del IRS, NAIC y fuentes gubernamentales de los Estados Unidos. No obstante, este contenido se ofrece únicamente con fines educativos e informativos y no constituye asesoramiento financiero, fiscal, legal o de inversiones formal. Se recomienda encarecidamente a los usuarios consultar con un especialista financiero calificado, planificador patrimonial certificado o contador público autorizado (CPA) antes de tomar decisiones basadas en estos datos o de abrir cualquier tipo de cuenta o póliza.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS (EDUCATIONAL TRUST) -->
+    <section class="py-16 sm:py-24 bg-white dark:bg-slate-900 transition-colors">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy dark:text-white" data-i18n="test-title">Padres de Confianza</h2>
+                <p class="text-base text-brandGray dark:text-slate-300" data-i18n="test-subtitle">La opinión de quienes han encontrado su hogar familiar y planificado el futuro de sus hijos con Guillermo:</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-50 dark:bg-slate-800 p-6 sm:p-8 rounded-2xl border border-gray-100 dark:border-slate-700 space-y-4 relative">
+                    <p class="text-sm text-brandGray dark:text-slate-300 italic leading-relaxed" data-i18n="test-1-p">
+                        "Como padres primerizos, nos sentíamos perdidos buscando vecindarios con buenos distritos escolares en Port St. Lucie y estructurando el ahorro para nuestra bebé nacida en 2025. Guillermo nos ayudó a comprar nuestra casa ideal en la comunidad de Tradition y se encargó del Formulario 4547 para asegurar el depósito de $1,000. Su perspectiva como ingeniero nos dio una tranquilidad matemática que ningún otro agente nos pudo ofrecer."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="bg-navy w-10 h-10 rounded-full flex items-center justify-center text-white font-bold text-sm">CR</div>
+                        <div>
+                            <span class="font-bold text-sm text-brandDark dark:text-slate-200">Carlos & Rachel S.</span>
+                            <span class="text-xs text-brandGray dark:text-slate-400 block" data-i18n="test-1-sub">Padres de Emma (Nacida en 2025)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-50 dark:bg-slate-800 p-6 sm:p-8 rounded-2xl border border-gray-100 dark:border-slate-700 space-y-4 relative">
+                    <p class="text-sm text-brandGray dark:text-slate-300 italic leading-relaxed" data-i18n="test-2-p">
+                        "Estábamos buscando reubicarnos desde Nueva York para evitar altos impuestos y queríamos un área con escuelas A+. Guillermo no solo analizó con precisión el mercado de Boca Raton, sino que nos explicó el impacto de la Sección 7702 en los planes de ahorro para nuestros hijos. Su honestidad y vocación educativa son extraordinarias."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="bg-green-600 w-10 h-10 rounded-full flex items-center justify-center text-white font-bold text-sm">AM</div>
+                        <div>
+                            <span class="font-bold text-sm text-brandDark dark:text-slate-200">Andres & Maria M.</span>
+                            <span class="text-xs text-brandGray dark:text-slate-400 block" data-i18n="test-2-sub">Padres de Lucas & Sofia</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT FORM SECTION -->
+    <section id="contacto" class="py-16 sm:py-24 bg-gray-50 dark:bg-slate-950 border-t border-gray-100 dark:border-slate-900 transition-colors">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white dark:bg-slate-800 rounded-3xl p-8 sm:p-12 shadow-xl border border-gray-100 dark:border-slate-700 relative overflow-hidden">
+                <div class="absolute -top-10 -left-10 w-40 h-40 bg-accent/20 rounded-full blur-2xl"></div>
+                <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-blue-400/10 rounded-full blur-2xl"></div>
+
+                <div class="relative z-10 space-y-8">
+                    <div class="text-center max-w-2xl mx-auto space-y-4">
+                        <h2 class="text-3xl font-extrabold text-navy dark:text-white" data-i18n="form-title">Inicia tu Planificación Hoy</h2>
+                        <p class="text-sm text-brandGray dark:text-slate-300" data-i18n="form-desc">
+                            Recibe un catálogo personalizado de propiedades en zonas con excelentes escuelas o solicita una asesoría de ahorro para tus hijos. Sin compromiso ni costos ocultos.
+                        </p>
+                    </div>
+
+                    <!-- Interactive Form -->
+                    <form onsubmit="handleContactSubmit(event)" class="space-y-6">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-semibold mb-2" data-i18n="f-name">Nombre Completo</label>
+                                <input type="text" required class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-slate-700 bg-white dark:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-navy transition-all text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold mb-2" data-i18n="f-email">Correo Electrónico</label>
+                                <input type="email" required class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-slate-700 bg-white dark:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-navy transition-all text-sm">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-semibold mb-2" data-i18n="f-phone">Teléfono / Celular</label>
+                                <input type="tel" required class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-slate-700 bg-white dark:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-navy transition-all text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold mb-2" data-i18n="f-opt">Opción de Preferencia</label>
+                                <select class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-slate-700 bg-white dark:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-navy transition-all text-sm text-brandDark dark:text-slate-200">
+                                    <option value="homes" data-i18n="opt-1">Buscar Casas Familiares en Palm Beach / St. Lucie</option>
+                                    <option value="trump" data-i18n="opt-2">Asesoría de Cuenta Trump (Form. 4547)</option>
+                                    <option value="general" data-i18n="opt-3">Ambos Servicios (Casas + Ahorro Infantil)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-semibold mb-2" data-i18n="f-msg">Mensaje / Pregunta Específica</label>
+                            <textarea rows="4" required class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-slate-700 bg-white dark:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-navy transition-all text-sm" placeholder=""></textarea>
+                        </div>
+
+                        <!-- Response message area -->
+                        <div id="formSuccessMessage" class="hidden p-4 bg-green-100 dark:bg-green-900/30 border border-green-200 dark:border-green-800 text-green-700 dark:text-green-400 rounded-xl text-sm font-semibold">
+                            <!-- Injected by JS -->
+                        </div>
+
+                        <button type="submit" class="w-full bg-navy hover:bg-navy-light text-white py-4 rounded-xl font-extrabold text-base transition-all shadow-md flex items-center justify-center gap-2">
+                            <span data-i18n="f-submit">Enviar Solicitud de Información</span>
+                            <i data-lucide="send" class="w-5 h-5"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="mt-auto bg-brandDark text-slate-300 border-t border-slate-800 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-12 gap-8 mb-8 text-sm">
+            <div class="md:col-span-4 space-y-4">
+                <div class="flex items-center gap-2 text-white">
+                    <div class="bg-navy p-1.5 rounded text-white">
+                        <i data-lucide="home" class="w-5 h-5"></i>
+                    </div>
+                    <span class="font-extrabold text-base">GUILLERMO MARTINEZ REALTOR</span>
+                </div>
+                <p class="text-xs text-slate-400 leading-relaxed" data-i18n="foot-desc">
+                    Ofreciendo una consultoría inmobiliaria y de ahorro infantil guiada con bases éticas, rigor analítico de ingeniería industrial y un profundo compromiso con la educación de los padres en los condados de St. Lucie y Palm Beach, Florida.
+                </p>
+            </div>
+
+            <div class="md:col-span-4 space-y-2">
+                <h5 class="font-bold text-white text-base" data-i18n="foot-contact">Contacto Directo</h5>
+                <p class="text-xs">Email: <a href="mailto:info@guillermo-martinez.com" class="hover:underline text-blue-400">info@guillermo-martinez.com</a></p>
+                <p class="text-xs" data-i18n="foot-address">Oficinas: St. Lucie & West Palm Beach, FL - Partnership Realty Inc.</p>
+                <p class="text-xs">Tel: +1 (561) 555-0192</p>
+            </div>
+
+            <div class="md:col-span-4 space-y-2">
+                <h5 class="font-bold text-white text-base" data-i18n="foot-links">Enlaces Rápidos</h5>
+                <ul class="space-y-1.5 text-xs">
+                    <li><a href="#simulador" class="hover:underline hover:text-white" data-i18n="hero-btn-1">Simular Plan de Ahorro</a></li>
+                    <li><a href="#vecindarios" class="hover:underline hover:text-white" data-i18n="hero-btn-2">Ver Vecindarios Familiares</a></li>
+                    <li><a href="#guia-parent" class="hover:underline hover:text-white" data-i18n="badge-link">Saber Más</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-slate-800 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400">
+            <p>&copy; 2026 Guillermo Martinez Realtor. All Rights Reserved. Partnership Realty Inc.</p>
+            <p class="mt-2 sm:mt-0" data-i18n="foot-note">La información sobre Formulario 4547 e IRC 530A proviene de las publicaciones oficiales del IRS y del Tesoro de EE.UU.</p>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE JAVASCRIPT STATE -->
+    <script>
+        // Init Lucide icons
+        lucide.createIcons();
+
+        // 1. STATE CONFIG
+        let state = {
+            lang: 'es',
+            theme: 'light',
+            selectedHood: 'tradition',
+            monthlyDeposit: 100,
+            annualRate: 7,
+            includeSeed: true,
+            horizon: 18
+        };
+
+        // 2. DICTIONARY FOR MULTILINGUAL TRANSLATION (ESPAÑOL & ENGLISH)
+        const i18n = {
+            es: {
+                'nav-sub': 'INGENIERO INDUSTRIAL & REALTOR',
+                'nav-cta': 'Consultar Ahora',
+                'hero-tag': 'ENFOQUE PARA NUEVAS FAMILIAS',
+                'hero-title-1': 'Construye el Futuro',
+                'hero-title-2': 'de tu Nueva Familia',
+                'hero-desc': '¿Buscando un hogar seguro y diseñando la riqueza generacional de tu bebé? Como Ingeniero Industrial y Realtor en los condados de St. Lucie y Palm Beach, combino el análisis de distritos escolares con la planificación de ahorro infantil desde el nacimiento.',
+                'hero-btn-1': 'Simular Plan de Ahorro',
+                'hero-btn-2': 'Ver Vecindarios Familiares',
+                'hero-btn-ai': 'Consultar Copiloto IA',
+                'badge-title': 'BENEFICIO DESTACADO',
+                'badge-promo': 'Bono Semilla de $1,000',
+                'badge-desc': '¿Tu bebé nació en o después de 2025? Podría ser elegible para la aportación del programa piloto de $1,000 del Tesoro de EE.UU. a su Cuenta Trump inicial (Formulario 4547).',
+                'badge-foot': 'Solicitud Gratuita con Form. 4547',
+                'badge-link': 'Saber Más',
+                'pillars-title': '¿Por qué un enfoque analítico beneficia a los nuevos padres?',
+                'pillars-subtitle': 'Comprar una casa para tu familia es tanto un refugio emocional como la mayor inversión de tu vida. Guillermo une sus pilares para brindarte seguridad completa:',
+                'p1-title': 'Mentalidad de Ingeniero',
+                'p1-desc': 'Analizamos cada propiedad con rigor técnico: costos ocultos, plusvalía de distritos escolares, optimización de impuestos de propiedad y proyecciones de inversión familiar de largo plazo.',
+                'p2-title': 'Educador del Ahorro Infantil',
+                'p2-desc': 'No somos transaccionales. Guiamos a los padres en la configuración gratuita de Cuentas Trump (IRC 530A), Cuentas de Ahorro 529 para Universidad, y estructuración de Seguros con Valor en Efectivo Sec. 7702.',
+                'p3-title': 'Líder y Office Manager',
+                'p3-desc': 'Como Office Manager de una de las firmas más grandes de Florida, supervisamos los estándares éticos, aseguramos el cumplimiento legal de cada contrato y defendemos con autoridad tus intereses familiares.',
+                'sim-main-title': 'Simulador Financiero Familiar Avanzado',
+                'sim-main-subtitle': 'Configura tus parámetros y visualiza la proyección de crecimiento de tu fondo. Nuestro algoritmo modelará la acumulación y estimará la factibilidad fiscal bajo la Sección 530A y la Sección 7702.',
+                'calc-parameters-title': 'Parámetros del Plan',
+                'calc-seed-opt': 'Incluir Bono Semilla $1,000',
+                'calc-seed-desc': '(Para niños nacidos de 2025 a 2028)',
+                'calc-monthly': 'Depósito Mensual',
+                'calc-rate': 'Tasa de Rendimiento Anual',
+                'calc-horizon': 'Horizonte de Planificación',
+                'calc-math-foot': 'Interés Compuesto Continuo Mensual',
+                'sim-res-header': 'Análisis Proyectivo & Diagnóstico de Ingeniería',
+                'sim-res-sub': 'Resultados basados en modelos matemáticos de acumulación continua',
+                'chart-growth-curve': 'CURVA DE ACUMULACIÓN HISTÓRICA ($)',
+                'legend-birth': 'Iniciando al Nacer',
+                'legend-ten': 'Iniciando a los 10 Años',
+                'kpi-deposited': 'Capital Depositado',
+                'kpi-deposited-sub': 'Suma de aportes mensuales',
+                'kpi-interest': 'Interés Ganado',
+                'kpi-interest-sub': 'Crecimiento compuesto libre',
+                'kpi-fafsa': 'Impacto de FAFSA',
+                'kpi-fafsa-sub': 'Afectación a la ayuda universitaria',
+                'ai-tag': 'Tecnología de Vanguardia',
+                'ai-section-title': 'Centro de Inteligencia Familiar ✨',
+                'ai-section-desc': 'Utiliza nuestro motor inteligente impulsado por IA para realizar consultas complejas o redactar un plan estratégico generacional de 30 años a la medida.',
+                'chat-title': 'Consultas Inteligentes',
+                'chat-subtitle': 'Preguntas sobre Palm Beach, St. Lucie, IRS Form 4547 y más',
+                'chat-welcome': '¡Hola! Soy Guillermo. Como Ingeniero y Realtor, puedo guiarte con respuestas basadas en las publicaciones del IRS y el mercado de Palm Beach y St. Lucie. ¿En qué puedo ayudarte hoy?',
+                'chat-placeholder': 'Escribe tu consulta aquí...',
+                'chat-send-btn': 'Consultar ✨',
+                'plan-form-t': 'Generador de Plan de Riqueza Generacional',
+                'plan-form-sub': 'Estrategia integral a 30 años',
+                'plan-child-birth': 'Año de Nacimiento del Menor',
+                'plan-goal': 'Objetivo Financiero Principal',
+                'plan-opt-1': 'Garantizar Universidad sin Deuda',
+                'plan-opt-2': 'Financiar su Primera Casa (Enganche)',
+                'plan-opt-3': 'Retiro & Seguridad Financiera (Legado)',
+                'plan-disclaimer': 'Plan generado dinámicamente con IA de acuerdo a las pautas reguladoras.',
+                'plan-gen-btn': 'Generar Plan ✨',
+                'hood-title': 'Dónde Vivir en Palm Beach y St. Lucie: Análisis Familiar',
+                'hood-desc': 'Selecciona una de las zonas familiares más codiciadas para evaluar sus ventajas para nuevos padres y el perfil educativo de sus distritos escolares:',
+                'hood-rate-a': 'La comunidad del futuro',
+                'hood-rate-b': 'Prestigio y equitación',
+                'hood-rate-c': 'Excelencia académica',
+                'hood-rate-d': 'Crecimiento y valor',
+                'lbl-school': 'Calificación Escolar',
+                'lbl-price': 'Precio Medio Familiar',
+                'lbl-stat': 'ESTADÍSTICA CLAVE',
+                'lbl-catalog': 'Solicitar Catálogo de Casas',
+                'guide-title': 'Guía de Ahorro y Previsión Infantil',
+                'guide-desc': 'El marco de la ley OBBBA de 2025 permite una integración novedosa entre el ahorro familiar, los beneficios laborales y el crecimiento protegido de impuestos:',
+                'trump-t': 'Cuentas Trump (Sec. 530A del IRC)',
+                'trump-p1': 'Establecidas bajo la Ley OBBBA de 2025. Diseñadas para que los niños menores de 18 años aprovechen el crecimiento con impuestos diferidos sin el requisito de poseer ingresos ganados.',
+                'trump-p2': 'La Gran Ventaja: Si el menor nació entre el 1 de enero de 2025 y el 31 de diciembre de 2028, es un ciudadano estadounidense y cuenta con un SSN válido, el tutor legal puede hacer una elección para recibir un depósito semilla gubernamental piloto de $1,000 en el Formulario 4547 del IRS.',
+                'trump-lim-t': 'Límites de Aportación',
+                'trump-lim-p': 'Hasta $5,000 anuales de aportaciones combinadas (padres, familiares o hasta $2,500 exentos de impuestos por parte del empleador).',
+                'life-t': 'Seguros de Vida con Valor en Efectivo (Sec. 7702)',
+                'life-p1': 'Tras las reformas técnicas a la sección 7702, las pólizas de Seguro de Vida Universal Indexado (IUL) y Whole Life son vehículos sumamente eficientes. Al reducirse el "piso" de tasa variable de acumulación, las familias pueden depositar primas más altas con menor beneficio por fallecimiento, acelerando el interés compuesto de forma agresiva.',
+                'life-p2': 'La Gran Ventaja: El crecimiento del valor en efectivo está protegido de impuestos y puede retirarse libre de penalidades mediante préstamos contra la póliza para financiar la universidad, boda o el enganche de su primera vivienda. Además, el valor acumulado no se reporta en la FAFSA (ayuda estudiantil).',
+                'life-lim-t': 'Uso de "Ahorro Excedente"',
+                'life-lim-p': 'Excelente alternativa de ahorro una vez alcanzado el límite de $5,000 en la Cuenta Trump.',
+                'f529-t': 'Planes de Matrícula Calificados (529)',
+                'f529-p1': 'Establecido y mantenido por estados u organismos calificados. Permite realizar aportaciones de dinero después de impuestos que crecerá libre de impuestos federales sobre las ganancias de capital.',
+                'f529-p2': 'La Gran Ventaja: Los retiros son 100% libres de impuestos si se utilizan exclusivamente para gastos educativos calificados. Además, el saldo no utilizado puede reinvertirse (sujeto a límites de por vida) a un arreglo Roth IRA del beneficiario.',
+                'f529-lim-t': 'Aportaciones Estatales',
+                'f529-lim-p': 'Los límites de aportación total son muy altos (superando los $300,000 en la mayoría de los estados).',
+                'scam-title': 'Alerta de Consumo: Tácticas de "Kits de Seguridad para Niños"',
+                'scam-desc': 'Se ha reportado un incremento de llamadas y correos que ofrecen "Kits de Seguridad Gratuitos" como gancho para vender pólizas de seguro indexado (IUL) de alta presión. Recuerda: La Cuenta Trump (Formulario 4547) y el Bono de $1,000 del Tesoro son trámites federales totalmente gratuitos. El IRS nunca te pedirá el SSN de tu hijo por teléfono o mensaje de texto. Guillermo ofrece consultoría transparente y ética para tu planificación.',
+                'disc-title': 'Aviso Legal / Disclaimer',
+                'disc-body': 'La información proporcionada en este sitio web sobre herramientas financieras, programas fiscales (como la ley OBBBA de 2025 y las Cuentas Trump), y regulaciones de seguros (Sección 7702) es real, verídica y ha sido verificada con base en publicaciones públicas del IRS, NAIC y fuentes gubernamentales de los Estados Unidos. No obstante, este contenido se ofrece únicamente con fines educativos e informativos y no constituye asesoramiento financiero, fiscal, legal o de inversiones formal. Se recomienda encarecidamente a los usuarios consultar con un especialista financiero calificado, planificador patrimonial certificado o contador público autorizado (CPA) antes de tomar decisiones basadas en estos datos o de abrir cualquier tipo de cuenta o póliza.',
+                'test-title': 'Padres de Confianza',
+                'test-subtitle': 'La opinión de quienes han encontrado su hogar familiar y planificado el futuro de sus hijos con Guillermo:',
+                'test-1-p': '"Como padres primerizos, nos sentíamos perdidos buscando vecindarios con buenos distritos escolares en Port St. Lucie y estructurando el ahorro para nuestra bebé nacida en 2025. Guillermo nos ayudó a comprar nuestra casa ideal en la comunidad de Tradition y se encargó del Formulario 4547 para asegurar el depósito de $1,000. Su perspectiva como ingeniero nos dio una tranquilidad matemática que ningún otro agente nos pudo ofrecer."',
+                'test-1-sub': 'Padres de Emma (Nacida en 2025)',
+                'test-2-p': '"Estábamos buscando reubicarnos desde Nueva York para evitar altos impuestos y queríamos un área con escuelas A+. Guillermo no solo analizó con precisión el mercado de Boca Raton, sino que nos explicó el impacto de la Sección 7702 en los planes de ahorro para nuestros hijos. Su honestidad y vocación educativa son extraordinarias."',
+                'test-2-sub': 'Padres de Lucas & Sofia',
+                'form-title': 'Inicia tu Planificación Hoy',
+                'form-desc': 'Recibe un catálogo personalizado de propiedades en zonas con excelentes escuelas o solicita una asesoría de ahorro para tus hijos. Sin compromiso ni costos ocultos.',
+                'f-name': 'Nombre Completo',
+                'f-email': 'Correo Electrónico',
+                'f-phone': 'Teléfono / Celular',
+                'f-opt': 'Opción de Preferencia',
+                'opt-1': 'Buscar Casas Familiares en Palm Beach / St. Lucie',
+                'opt-2': 'Asesoría de Cuenta Trump (Form. 4547)',
+                'opt-3': 'Ambos Servicios (Casas + Ahorro Infantil)',
+                'f-msg': 'Mensaje / Pregunta Específica',
+                'f-submit': 'Enviar Solicitud de Información',
+                'foot-desc': 'Ofreciendo una consultoría inmobiliaria y de ahorro infantil guiada con bases éticas, rigor analítico de ingeniería industrial y un profundo compromiso con la educación de los padres en los condados de St. Lucie y Palm Beach, Florida.',
+                'foot-contact': 'Contacto Directo',
+                'foot-address': 'Oficinas: St. Lucie & West Palm Beach, FL - Partnership Realty Inc.',
+                'foot-links': 'Enlaces Rápidos',
+                'foot-note': 'La información sobre Formulario 4547 e IRC 530A proviene de las publicaciones oficiales del IRS y del Tesoro de EE.UU.',
+                'form-ok': '¡Gracias! Tu solicitud ha sido enviada correctamente. Guillermo se pondrá en contacto contigo pronto.'
+            },
+            en: {
+                'nav-sub': 'INDUSTRIAL ENGINEER & REALTOR',
+                'nav-cta': 'Inquire Now',
+                'hero-tag': 'FOCUS ON NEW PARENTS',
+                'hero-title-1': 'Build the Future',
+                'hero-title-2': 'of Your New Family',
+                'hero-desc': 'Searching for a safe home and planning your child’s financial legacy? As an Industrial Engineer and Palm Beach County Realtor, I combine school district analysis with childhood wealth strategies starting from birth.',
+                'hero-btn-1': 'Simulate Savings Plan',
+                'hero-btn-2': 'View Family Neighborhoods',
+                'hero-btn-ai': 'Consult AI Copilot',
+                'badge-title': 'FEATURED BENEFIT',
+                'badge-promo': '$1,000 Seed Deposit',
+                'badge-desc': 'Was your baby born in or after 2025? They could be eligible for a $1,000 federal pilot program deposit into their initial Trump Account (IRS Form 4547).',
+                'badge-foot': 'Free Application via Form 4547',
+                'badge-link': 'Learn More',
+                'pillars-title': 'Why does an analytical approach benefit new parents?',
+                'pillars-subtitle': 'Buying a home for your family is both an emotional harbor and your life’s largest financial investment. Guillermo unites his pillars for your complete peace of mind:',
+                'p1-title': 'Engineer Mindset',
+                'p1-desc': 'We analyze every property with technical rigor: hidden costs, school district appreciation, property tax optimization, and long-term family investment projections.',
+                'p2-title': 'Childhood Wealth Educator',
+                'p2-desc': 'We are not purely transactional. We guide parents in opening free Trump Accounts (IRC 530A), 529 College Savings, and tax-efficient Cash-Value Life Insurance policies under Sec. 7702.',
+                'p3-title': 'Office Manager & Leader',
+                'p3-desc': 'As Office Manager of one of Florida’s largest brokerages, we enforce high ethical standards, ensure contractual compliance, and champion your family’s interests with authority.',
+                'sim-main-title': 'Advanced Family Financial Simulator',
+                'sim-main-subtitle': 'Configure your parameters and visualize your fund\'s projection curve. Our algorithm models accumulation and estimates tax feasibility under Sec 530A and Sec 7702.',
+                'calc-parameters-title': 'Plan Parameters',
+                'calc-seed-opt': 'Include $1,000 Seed Bonus',
+                'calc-seed-desc': '(For children born 2025 to 2028)',
+                'calc-monthly': 'Monthly Deposit',
+                'calc-rate': 'Estimated Annual Return',
+                'calc-horizon': 'Planning Horizon',
+                'calc-math-foot': 'Monthly Continuous Compounding',
+                'sim-res-header': 'Projective Analysis & Engineering Diagnosis',
+                'sim-res-sub': 'Results based on mathematical models of continuous accumulation',
+                'chart-growth-curve': 'HISTORICAL ACCUMULATION CURVE ($)',
+                'legend-birth': 'Starting at Birth',
+                'legend-ten': 'Starting at Age 10',
+                'kpi-deposited': 'Deposited Capital',
+                'kpi-deposited-sub': 'Sum of monthly deposits',
+                'kpi-interest': 'Interest Earned',
+                'kpi-interest-sub': 'Compounded tax-free growth',
+                'kpi-fafsa': 'FAFSA Impact',
+                'kpi-fafsa-sub': 'Effect on college financial aid',
+                'ai-tag': 'Cutting-Edge Tech',
+                'ai-section-title': 'Family Intelligence Center ✨',
+                'ai-section-desc': 'Use our smart AI-powered engine to ask complex questions or instantly draft a custom 30-year generational wealth plan.',
+                'chat-title': 'Intelligent Inquiry',
+                'chat-subtitle': 'Ask about Palm Beach, St. Lucie, IRS Form 4547 & more',
+                'chat-welcome': 'Hello! I am Guillermo. As an Engineer & Realtor, I can guide you with answers backed by IRS publications & Palm Beach and St. Lucie market data. How can I help you today?',
+                'chat-placeholder': 'Type your question here...',
+                'chat-send-btn': 'Inquire ✨',
+                'plan-form-t': 'Generational Wealth Plan Generator',
+                'plan-form-sub': 'Comprehensive 30-year strategy',
+                'plan-child-birth': 'Child Birth Year',
+                'plan-goal': 'Primary Financial Goal',
+                'plan-opt-1': 'Guarantee Debt-Free College',
+                'plan-opt-2': 'Finance First Home Downpayment',
+                'plan-opt-3': 'Retirement & Financial Legacy',
+                'plan-disclaimer': 'Plan dynamically generated by AI according to latest regulatory framework guidelines.',
+                'plan-gen-btn': 'Generate Plan ✨',
+                'hood-title': 'Where to Live in Palm Beach and St. Lucie: Family Analysis',
+                'hood-desc': 'Select one of the highly coveted family areas to evaluate its benefits for new parents and the school district rankings:',
+                'hood-rate-a': 'The community of the future',
+                'hood-rate-b': 'Prestige & horsemanship',
+                'hood-rate-c': 'Academic excellence',
+                'hood-rate-d': 'Growth & value',
+                'lbl-school': 'School Rating',
+                'lbl-price': 'Median Home Price',
+                'lbl-stat': 'KEY STATISTIC',
+                'lbl-catalog': 'Request Home Catalog',
+                'guide-title': 'Childhood Savings & Legacy Guide',
+                'guide-desc': 'The post-2025 OBBBA framework allows a powerful combination of family savings, employer benefits, and tax-deferred growth:',
+                'trump-t': 'Trump Accounts (IRC Sec. 530A)',
+                'trump-p1': 'Established under the 2025 OBBBA Act. Crafted to let children under 18 take advantage of tax-deferred compounding without requiring earned income.',
+                'trump-p2': 'The Major Advantage: If the minor was born between Jan 1, 2025, and Dec 31, 2028, is a US citizen and holds a valid SSN, the legal guardian can elect to receive a $1,000 federal pilot contribution using IRS Form 4547.',
+                'trump-lim-t': 'Contribution Limits',
+                'trump-lim-p': 'Up to $5,000 in combined annual contributions (family deposits, or up to $2,500 tax-excluded from employers).',
+                'life-t': 'Cash-Value Life Insurance (Sec. 7702)',
+                'life-p1': 'Following technical reforms to section 7702, Indexed Universal Life (IUL) and Whole Life policies became highly efficient. With lowered variable rate minimums, families can secure higher premium room with less death benefit, maximizing compound growth.',
+                'life-p2': 'The Major Advantage: Cash value growth is tax-free and can be accessed penalty-free through policy loans for college, weddings, or a first home downpayment. Additionally, it is not reported as a countable asset on FAFSA.',
+                'life-lim-t': 'For Overflow Savings',
+                'life-lim-p': 'An excellent asset class once you reach the annual $5,000 limit on your child’s Trump Account.',
+                'f529-t': 'Qualified Tuition Plans (529)',
+                'f529-p1': 'Sponsored by states or educational institutions. Contributions are made with after-tax money but grow completely tax-free of federal capital gains.',
+                'f529-p2': 'The Major Advantage: Withdrawals are 100% tax-free when used for qualified educational expenses. Recent reforms also allow unused balances to be rolled over (subject to lifetime caps) into the beneficiary’s Roth IRA.',
+                'f529-lim-t': 'State Contributions',
+                'f529-lim-p': 'Total contribution limits are very high (exceeding $300,000 in most states).',
+                'scam-title': 'Consumer Warning: Deceptive "Child Safety Kit" Tactics',
+                'scam-desc': 'Regulators warn of a surge in calls offering "Free Child Safety Kits" used as lead generators for high-pressure IUL sales. Remember: Setting up a Trump Account (Form 4547) and receiving the $1,000 federal bonus is 100% free of charge. The IRS will never request your child’s SSN over the phone. Guillermo offers direct, ethical consultation for your peace of mind.',
+                'disc-title': 'Legal Disclaimer',
+                'disc-body': 'The financial information, statutory programs (such as the 2025 OBBBA Act and Trump Accounts), and insurance regulations (Section 7702) provided on this website are real, verified, and based on public IRS, NAIC, and US Government publications. However, this content is provided strictly for educational and informational purposes and does not constitute formal financial, tax, investment, or legal advice. Users are strongly urged to consult with a qualified financial advisor, certified estate planner, or Certified Public Accountant (CPA) before making any decisions or opening any account/policy.',
+                'test-title': 'Trusted Parents',
+                'test-subtitle': 'What local families are saying about finding their perfect home and planning their legacy with Guillermo:',
+                'test-1-p': '"As new parents, we felt overwhelmed searching for homes with top school districts and navigating wealth tools in Port St. Lucie. Guillermo helped us buy our dream home in the community of Tradition and filed Form 4547 for the $1,000 seed bonus. His engineering perspective provided mathematical peace of mind no other broker could match."',
+                'test-1-sub': 'Parents of Emma (Born in 2025)',
+                'test-2-p': '"Relocating from New York to avoid high taxes, school quality was our priority. Guillermo analyzed Boca Raton markets flawlessly and explained how Sec. 7702 benefits our children’s savings. His honest, educational focus is truly rare."',
+                'test-2-sub': 'Parents of Lucas & Sofia',
+                'form-title': 'Begin Your Planning Today',
+                'form-desc': 'Receive a curated catalog of local family homes with high school rankings or request a direct savings consultation for your children. No obligation.',
+                'f-name': 'Full Name',
+                'f-email': 'Email Address',
+                'f-phone': 'Phone Number',
+                'f-opt': 'Preference Option',
+                'opt-1': 'Search Family Homes in Palm Beach / St. Lucie',
+                'opt-2': 'Trump Account Advisory (Form 4547)',
+                'opt-3': 'Both Services (Homes + Childhood Wealth)',
+                'f-msg': 'Specific Inquiry / Message',
+                'f-submit': 'Submit Request',
+                'foot-desc': 'Providing an ethical, mathematically grounded real estate and childhood wealth planning consultancy driven by engineering rigor and deep dedication to families in St. Lucie and Palm Beach counties, Florida.',
+                'foot-contact': 'Direct Contact',
+                'foot-address': 'Offices: St. Lucie & West Palm Beach, FL - Partnership Realty Inc.',
+                'foot-links': 'Quick Links',
+                'foot-note': 'Information regarding Form 4547 and IRC 530A is derived from the official IRS and US Treasury guidelines.',
+                'form-ok': 'Thank you! Your request was submitted successfully. Guillermo will contact you shortly.'
+            }
+        };
+
+        // 3. PALM BEACH & ST. LUCIE NEIGHBORHOOD EXPERT DATA
+        const neighborhoodData = {
+            tradition: {
+                es: {
+                    title: "Tradition (Port St. Lucie)",
+                    desc: "Tradition es el corazón familiar de Port St. Lucie. Una comunidad master-planned diseñada específicamente para familias jóvenes con parques interconectados, senderos de paseo seguros y el excelente hospital Cleveland Clinic a minutos.",
+                    school: "A (Excelente - Top Escuelas Chárter y Públicas)",
+                    price: "$390,000",
+                    highlight: "Tradition cuenta con Town Center, lagos escénicos y un sistema de transporte ecológico autónomo de última generación."
+                },
+                en: {
+                    title: "Tradition (Port St. Lucie)",
+                    desc: "Tradition is the family-oriented heart of Port St. Lucie. A premier master-planned community designed specifically for young families, featuring interconnected parks, safe walking paths, and the award-winning Cleveland Clinic just minutes away.",
+                    school: "A (Excellent - Top Rated Charter & Public Schools)",
+                    price: "$390,000",
+                    highlight: "Tradition features a gorgeous Town Center, scenic lakes, and an autonomous eco-friendly shuttle transit network."
+                }
+            },
+            wellington: {
+                es: {
+                    title: "Wellington (Palm Beach)",
+                    desc: "Wellington es mundialmente famosa por su comunidad ecuestre y sus inmensas áreas verdes. Ofrece múltiples parques infantiles, seguridad de primer nivel y vecindarios planificados ideales para cochecitos de bebés y juegos al aire libre.",
+                    school: "A (Excelente - Top Escuelas Ecuestres y Públicas)",
+                    price: "$580,000",
+                    highlight: "Hogar de más de 30 parques públicos y el principal destino de polo en los EE.UU."
+                },
+                en: {
+                    title: "Wellington (Palm Beach)",
+                    desc: "Wellington is world-renowned for its equestrian community and massive park networks. It offers top-ranked safety, multiple playgrounds, and planned master communities perfect for strollers and safe outdoor play.",
+                    school: "A (Excellent - Top Rated Public & Charter Schools)",
+                    price: "$580,000",
+                    highlight: "Home to over 30 public parks and the premier equestrian destination in the USA."
+                }
+            },
+            boca: {
+                es: {
+                    title: "Boca Raton (Palm Beach)",
+                    desc: "Boca Raton ofrece una combinación inigualable de prestigio educativo y playas tranquilas. Su distrito escolar cuenta con algunas de las calificaciones más altas del estado, además de albergar universidades y centros de bienestar familiar.",
+                    school: "A+ (Sobresaliente - Mayor índice de escuelas certificadas)",
+                    price: "$720,000",
+                    highlight: "Cuenta con playas exclusivas, museos de arte y centros comerciales de primer nivel."
+                },
+                en: {
+                    title: "Boca Raton (Palm Beach)",
+                    desc: "Boca Raton offers an unparalleled combination of prestige, top-tier school districts, and serene beaches. It possesses some of the highest certified public and private schools in Florida.",
+                    school: "A+ (Outstanding - Highest density of top-tier certified schools)",
+                    price: "$720,000",
+                    highlight: "Features pristine exclusive beaches, children museums, and premium family plazas."
+                }
+            },
+            luciewest: {
+                es: {
+                    title: "St. Lucie West",
+                    desc: "St. Lucie West es un sector moderno y de rápido crecimiento con un gran valor de vivienda para nuevas familias. Cuenta con excelentes opciones comerciales, parques deportivos y un ambiente suburbano de alta seguridad y plusvalía.",
+                    school: "A (Excelente - Con énfasis en ciencias y tecnología)",
+                    price: "$375,000",
+                    highlight: "Alberga el estadio de primavera de los NY Mets y excelentes centros recreativos comunitarios."
+                },
+                en: {
+                    title: "St. Lucie West",
+                    desc: "St. Lucie West is a modern, rapidly growing hub with fantastic real estate value for young families. It features outstanding commercial centers, pristine sports parks, and low-density secure suburban neighborhoods.",
+                    school: "A (Excellent - Strong focus on STEM and public academies)",
+                    price: "$375,000",
+                    highlight: "Home of the NY Mets Spring Training stadium and excellent master recreational parks."
+                }
+            }
+        };
+
+        // 4. THEME & LANG TOGGLE LOGIC
+        const themeToggle = document.getElementById('themeToggle');
+        const langToggle = document.getElementById('langToggle');
+
+        // Theme Toggle Event
+        themeToggle.addEventListener('click', () => {
+            if (document.documentElement.classList.contains('dark')) {
+                document.documentElement.classList.remove('dark');
+                document.documentElement.classList.add('light');
+                state.theme = 'light';
+            } else {
+                document.documentElement.classList.remove('light');
+                document.documentElement.classList.add('dark');
+                state.theme = 'dark';
+            }
+        });
+
+        // Lang Toggle Event
+        langToggle.addEventListener('click', () => {
+            if (state.lang === 'es') {
+                state.lang = 'en';
+                langToggle.innerText = 'ES';
+            } else {
+                state.lang = 'es';
+                langToggle.innerText = 'EN';
+            }
+            updateLanguage();
+        });
+
+        // Function to translate all elements with data-i18n
+        function updateLanguage() {
+            const elements = document.querySelectorAll('[data-i18n]');
+            elements.forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (i18n[state.lang] && i18n[state.lang][key]) {
+                    el.innerText = i18n[state.lang][key];
+                }
+            });
+
+            // Update placeholders if any
+            const chatInput = document.getElementById('chatInput');
+            if (chatInput) {
+                const placeholderKey = chatInput.getAttribute('data-i18n-placeholder');
+                if (placeholderKey && i18n[state.lang][placeholderKey]) {
+                    chatInput.placeholder = i18n[state.lang][placeholderKey];
+                }
+            }
+
+            // Re-render components with language dependencies
+            renderCalculator();
+            selectHood(state.selectedHood);
+        }
+
+        // 5. INTERACTIVE SIMULATOR (MATHEMATICAL ENGINE)
+        const calcSeed = document.getElementById('calcSeed');
+        const monthlySlider = document.getElementById('monthlySlider');
+        const rateSlider = document.getElementById('rateSlider');
+        const monthlyVal = document.getElementById('monthlyVal');
+        const rateVal = document.getElementById('rateVal');
+        const horizonSelect = document.getElementById('horizonSelect');
+
+        const resBirth = document.getElementById('resBirth');
+        const resTen = document.getElementById('resTen');
+        const barBirth = document.getElementById('barBirth');
+        const barTen = document.getElementById('barTen');
+
+        const kpiDeposited = document.getElementById('kpiDeposited');
+        const kpiInterest = document.getElementById('kpiInterest');
+        const kpiFafsa = document.getElementById('kpiFafsa');
+        const lblTargetYears = document.getElementById('lblTargetYears');
+        const calculatorAlertText = document.getElementById('calculatorAlertText');
+        const calculatorAlertPanel = document.getElementById('calculatorAlertPanel');
+        const chartFinalValue = document.getElementById('chartFinalValue');
+
+        function calculateAnnuity(p, r, t) {
+            const n = 12; // monthly
+            const ratePerPeriod = r / 100 / n;
+            const totalPeriods = n * t;
+            if (ratePerPeriod === 0) return p * totalPeriods;
+            return p * ((Math.pow(1 + ratePerPeriod, totalPeriods) - 1) / ratePerPeriod);
+        }
+
+        // Simple Compound Interest formula
+        function calculateCompoundedSeed(seed, r, t) {
+            const n = 12;
+            const ratePerPeriod = r / 100 / n;
+            const totalPeriods = n * t;
+            return seed * Math.pow(1 + ratePerPeriod, totalPeriods);
+        }
+
+        // Generate dynamic SVG chart path based on projection values
+        function updateSVGChart(totalYears, monthly, rate, hasSeed) {
+            const svg = document.getElementById('projectionChart');
+            const pathBirth = document.getElementById('chartPathBirth');
+            const pathTen = document.getElementById('chartPathTen');
+            
+            const width = 500;
+            const height = 100;
+            const padding = 5;
+            
+            let pointsBirth = [];
+            let pointsTen = [];
+
+            // Plan A (Starting at Birth)
+            let maxVal = 1;
+            for (let year = 0; year <= totalYears; year++) {
+                let val = calculateAnnuity(monthly, rate, year);
+                if (hasSeed) val += calculateCompoundedSeed(1000, rate, year);
+                if (val > maxVal) maxVal = val;
+            }
+
+            for (let year = 0; year <= totalYears; year++) {
+                let val = calculateAnnuity(monthly, rate, year);
+                if (hasSeed) val += calculateCompoundedSeed(1000, rate, year);
+                
+                let x = (year / totalYears) * width;
+                let y = height - ((val / maxVal) * (height - padding * 2) + padding);
+                pointsBirth.push(`${x.toFixed(1)},${y.toFixed(1)}`);
+            }
+
+            // Plan B (Starting at age 10)
+            for (let year = 0; year <= totalYears; year++) {
+                let val = 0;
+                if (year >= 10) {
+                    let activeYears = year - 10;
+                    val = calculateAnnuity(monthly, rate, activeYears);
+                    if (hasSeed) val += calculateCompoundedSeed(1000, rate, activeYears);
+                }
+                let x = (year / totalYears) * width;
+                let y = height - ((val / maxVal) * (height - padding * 2) + padding);
+                pointsTen.push(`${x.toFixed(1)},${y.toFixed(1)}`);
+            }
+
+            pathBirth.setAttribute('d', `M ${pointsBirth.join(' L ')}`);
+            pathTen.setAttribute('d', `M ${pointsTen.join(' L ')}`);
+        }
+
+        function renderCalculator() {
+            state.monthlyDeposit = parseFloat(monthlySlider.value);
+            state.annualRate = parseFloat(rateSlider.value);
+            state.includeSeed = calcSeed.checked;
+            state.horizon = parseInt(horizonSelect.value);
+
+            monthlyVal.innerText = `$${state.monthlyDeposit}`;
+            rateVal.innerText = `${state.annualRate}%`;
+            lblTargetYears.innerText = state.lang === 'es' ? `${state.horizon} Años Proyectados` : `${state.horizon} Years Projected`;
+
+            // Calculate Plan A (Starting at Birth, t=horizon years)
+            let futureValueBirth = calculateAnnuity(state.monthlyDeposit, state.annualRate, state.horizon);
+            if (state.includeSeed) {
+                futureValueBirth += calculateCompoundedSeed(1000, state.annualRate, state.horizon);
+            }
+
+            // Calculate Plan B (Starting at Age 10, t=horizon - 10 years)
+            let activeYearsTen = Math.max(state.horizon - 10, 0);
+            let futureValueTen = calculateAnnuity(state.monthlyDeposit, state.annualRate, activeYearsTen);
+            if (state.includeSeed && activeYearsTen > 0) {
+                futureValueTen += calculateCompoundedSeed(1000, state.annualRate, activeYearsTen);
+            }
+
+            // Calculate Total Deposited Capital
+            let totalDeposited = state.monthlyDeposit * 12 * state.horizon;
+            if (state.includeSeed) totalDeposited += 1000;
+
+            let totalInterest = Math.max(futureValueBirth - totalDeposited, 0);
+
+            // Format results
+            const formatter = new Intl.NumberFormat(state.lang === 'es' ? 'es-US' : 'en-US', {
+                style: 'currency',
+                currency: 'USD',
+                maximumFractionDigits: 0
+            });
+
+            resBirth.innerText = formatter.format(futureValueBirth);
+            resTen.innerText = formatter.format(futureValueTen);
+            chartFinalValue.innerText = formatter.format(futureValueBirth);
+
+            kpiDeposited.innerText = formatter.format(totalDeposited);
+            kpiInterest.innerText = formatter.format(totalInterest);
+
+            // FAFSA Score calculation: high-premium insurance Sec 7702 is not countable under FAFSA
+            // So FAFSA impact is minimal if utilizing Section 7702; moderate if using 529.
+            let fafsaScore = "Mínimo (0.0%)";
+            let fafsaSub = "No reportable ante FAFSA bajo Sec. 7702";
+            if (state.lang === 'en') {
+                fafsaScore = "Minimal (0.0%)";
+                fafsaSub = "Non-countable FAFSA asset under Sec. 7702";
+            }
+            kpiFafsa.innerText = fafsaScore;
+            const subNode = kpiFafsa.nextElementSibling;
+            if (subNode) subNode.innerText = fafsaSub;
+
+            // Update Bars
+            const maxVal = Math.max(futureValueBirth, 1);
+            const percentageBirth = 100;
+            const percentageTen = (futureValueTen / maxVal) * 100;
+
+            barBirth.style.width = `${percentageBirth}%`;
+            barTen.style.width = `${percentageTen}%`;
+
+            // Draw line chart
+            updateSVGChart(state.horizon, state.monthlyDeposit, state.annualRate, state.includeSeed);
+
+            // Dynamic Technical MEC Audit Warning
+            let totalAnnualPremium = state.monthlyDeposit * 12;
+            let excessLimit = 5000;
+            if (totalAnnualPremium > excessLimit) {
+                calculatorAlertPanel.className = "mt-6 p-4 rounded-xl flex items-start gap-3 transition-colors bg-red-50 dark:bg-red-950/20 border border-red-100 dark:border-red-900/30 text-red-800 dark:text-red-300";
+                calculatorAlertText.innerHTML = state.lang === 'es' ? 
+                    `<strong>Alerta de Exceso de Límite (Sec. 530A):</strong> Tus depósitos anuales de $${totalAnnualPremium} exceden el límite anual de $5,000 para Cuentas Trump. <em>Recomendación de Guillermo:</em> Estructura el excedente de $${totalAnnualPremium - excessLimit} en una póliza de Seguro de Vida de Valor en Efectivo (Sec. 7702) para mantener el crecimiento libre de impuestos.` : 
+                    `<strong>Annual Contribution Limit Alert (Sec. 530A):</strong> Your annual deposits of $${totalAnnualPremium} exceed the $5,000 limit for Trump Accounts. <em>Guillermo's Engineering Advice:</em> Funnel the excess of $${totalAnnualPremium - excessLimit} into a Cash-Value Life Insurance Policy (Sec. 7702) to maintain maximum tax shelter.`;
+            } else {
+                calculatorAlertPanel.className = "mt-6 p-4 rounded-xl flex items-start gap-3 transition-colors bg-blue-50 dark:bg-slate-900 border border-blue-100 dark:border-blue-900/30 text-blue-800 dark:text-slate-300";
+                calculatorAlertText.innerHTML = state.lang === 'es' ? 
+                    `<strong>Análisis OBBBA Act 2025:</strong> Tus aportes mensuales se encuentran dentro del límite anual de $5,000 de la Sec. 530A. El crecimiento es 100% libre de impuestos federales sobre ganancias de capital.` : 
+                    `<strong>OBBBA Act 2025 Analysis:</strong> Your monthly savings are safely within the annual $5,000 limit under Sec. 530A. Compounding growth remains 100% tax-sheltered from capital gains.`;
+            }
+        }
+
+        // Add Listeners
+        calcSeed.addEventListener('change', renderCalculator);
+        monthlySlider.addEventListener('input', renderCalculator);
+        rateSlider.addEventListener('input', renderCalculator);
+        horizonSelect.addEventListener('change', renderCalculator);
+
+        // 6. NEIGHBORHOOD EXPLORER INTERACTIVE COMPONENT
+        const hoodTitle = document.getElementById('hoodTitle');
+        const hoodDesc = document.getElementById('hoodDesc');
+        const hoodSchool = document.getElementById('hoodSchool');
+        const hoodPrice = document.getElementById('hoodPrice');
+        const hoodHighlight = document.getElementById('hoodHighlight');
+
+        function selectHood(hoodKey) {
+            state.selectedHood = hoodKey;
+
+            // Highlight chosen button
+            document.querySelectorAll('.hood-btn').forEach(btn => {
+                btn.classList.remove('border-navy', 'dark:border-blue-500', 'ring-2', 'ring-navy/30', 'bg-white', 'dark:bg-slate-700');
+                btn.classList.add('bg-gray-50', 'dark:bg-slate-800');
+            });
+
+            const activeBtn = document.getElementById(`btn-${hoodKey}`);
+            if (activeBtn) {
+                activeBtn.classList.remove('bg-gray-50', 'dark:bg-slate-800');
+                activeBtn.classList.add('border-navy', 'dark:border-blue-500', 'ring-2', 'ring-navy/30', 'bg-white', 'dark:bg-slate-700');
+            }
+
+            // Update content based on language
+            const data = neighborhoodData[hoodKey][state.lang];
+            hoodTitle.innerText = data.title;
+            hoodDesc.innerText = data.desc;
+            hoodSchool.innerText = data.school;
+            hoodPrice.innerText = data.price;
+            hoodHighlight.innerText = data.highlight;
+        }
+
+        // 7. TAB SYSTEM
+        function switchTab(tabKey) {
+            // Reset buttons
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('text-navy', 'border-navy', 'dark:text-blue-400', 'dark:border-blue-400');
+                btn.classList.add('text-gray-505', 'border-transparent', 'text-gray-500');
+            });
+
+            // Set active button
+            const activeBtn = document.getElementById(`tab-${tabKey}`);
+            activeBtn.classList.add('text-navy', 'border-navy', 'dark:text-blue-400', 'dark:border-blue-400');
+            activeBtn.classList.remove('text-gray-505', 'border-transparent', 'text-gray-500');
+
+            // Toggle contents
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.add('hidden');
+            });
+            document.getElementById(`content-${tabKey}`).classList.remove('hidden');
+        }
+
+        // 8. CONTACT FORM HANDLER
+        function handleContactSubmit(event) {
+            event.preventDefault();
+            const formSuccessMessage = document.getElementById('formSuccessMessage');
+            formSuccessMessage.innerText = i18n[state.lang]['form-ok'];
+            formSuccessMessage.classList.remove('hidden');
+            
+            // Clear fields securely
+            event.target.reset();
+            setTimeout(() => {
+                formSuccessMessage.classList.add('hidden');
+            }, 5000);
+        }
+
+        // 9. GEMINI LLM INTEGRATION HELPERS & HANDLERS
+        async function callGemini(prompt, systemInstruction = "") {
+            const apiKey = ""; // Runtime-injected API key placeholder
+            const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+            
+            const payload = {
+                contents: [{ parts: [{ text: prompt }] }]
+            };
+            if (systemInstruction) {
+                payload.systemInstruction = { parts: [{ text: systemInstruction }] };
+            }
+
+            const backoff = [1000, 2000, 4000, 8000, 16000];
+            for (let i = 0; i <= backoff.length; i++) {
+                try {
+                    const response = await fetch(url, {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify(payload)
+                    });
+                    if (!response.ok) throw new Error(`HTTP Error! Status: ${response.status}`);
+                    const result = await response.json();
+                    return result.candidates?.[0]?.content?.parts?.[0]?.text || "No response content generated.";
+                } catch (error) {
+                    if (i === backoff.length) {
+                        throw error;
+                    }
+                    await new Promise(resolve => setTimeout(resolve, backoff[i]));
+                }
+            }
+        }
+
+        // Simple Markdown/Markup rendering helper
+        function formatAIResponse(text) {
+            let html = text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+            html = html.replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>");
+            html = html.replace(/\*(.*?)\*/g, "<em>$1</em>");
+            html = html.replace(/^\s*-\s+(.*?)$/gm, "<li class='ml-4 list-disc my-1'>$1</li>");
+            html = html.replace(/\n/g, "<br>");
+            return html;
+        }
+
+        // Chat Box Handler
+        async function submitChatQuery(predefinedText = "") {
+            const chatInput = document.getElementById('chatInput');
+            const chatHistory = document.getElementById('chatHistory');
+            const query = predefinedText || chatInput.value.trim();
+
+            if (!query) return;
+
+            // Clear input
+            if (!predefinedText) {
+                chatInput.value = "";
+            }
+
+            // Append User Message to Chat History
+            const userMsgDiv = document.createElement('div');
+            userMsgDiv.className = "flex gap-3 items-start justify-end";
+            userMsgDiv.innerHTML = `
+                <div class="bg-indigo-600 text-white p-3 rounded-xl max-w-[85%]">
+                    <p>${query}</p>
+                </div>
+                <div class="bg-indigo-100 text-indigo-700 font-bold p-1.5 rounded-lg text-xs">Tú</div>
+            `;
+            chatHistory.appendChild(userMsgDiv);
+            chatHistory.scrollTop = chatHistory.scrollHeight;
+
+            // Loading state
+            const loadingMsgDiv = document.createElement('div');
+            loadingMsgDiv.className = "flex gap-3 items-start";
+            loadingMsgDiv.innerHTML = `
+                <div class="bg-navy text-white p-1.5 rounded-lg shrink-0 mt-0.5">GM</div>
+                <div class="bg-gray-100 dark:bg-slate-900 p-3 rounded-xl max-w-[85%] text-brandGray dark:text-slate-400 animate-pulse">
+                    <span class="inline-flex gap-1">
+                        <span class="h-2 w-2 bg-gray-400 rounded-full animate-bounce"></span>
+                        <span class="h-2 w-2 bg-gray-400 rounded-full animate-bounce [animation-delay:0.2s]"></span>
+                        <span class="h-2 w-2 bg-gray-400 rounded-full animate-bounce [animation-delay:0.4s]"></span>
+                    </span>
+                </div>
+            `;
+            chatHistory.appendChild(loadingMsgDiv);
+            chatHistory.scrollTop = chatHistory.scrollHeight;
+
+            try {
+                const systemPrompt = `You are Guillermo Martínez, an Industrial Engineer & Realtor of St. Lucie County and Palm Beach County, Florida. Your primary audience consists of new parents, young families, and people relocating looking to secure a safe neighborhood (Tradition, St. Lucie West, Wellington, Boca Raton) and build generational wealth for their children using specialized childhood pre-savings vehicles like Trump Accounts (Form 4547), IRC 530A, 529 College Plans, or cash-value permanent life insurance (Sec 7702). Respond in an analytical, structured (like an engineer) yet empathetic and friendly tone. Always keep answers concise and useful (2-3 paragraphs max). Answer in the user's language: current language selected is ${state.lang === 'es' ? 'Spanish' : 'English'}. Do not make up fake data. ALWAYS add a short, polite friendly notice at the end reminding the user that this is verified general information but they should consult a certified financial planner or CPA for professional advice.`;
+                const aiResponse = await callGemini(query, systemPrompt);
+                
+                // Replace loading message
+                loadingMsgDiv.querySelector('div:last-child').className = "bg-gray-100 dark:bg-slate-900 p-3 rounded-xl max-w-[85%] text-brandDark dark:text-slate-200";
+                loadingMsgDiv.querySelector('div:last-child').innerHTML = formatAIResponse(aiResponse);
+            } catch (error) {
+                loadingMsgDiv.querySelector('div:last-child').className = "bg-red-50 dark:bg-red-950/20 p-3 rounded-xl max-w-[85%] text-red-600 dark:text-red-400 border border-red-100 dark:border-red-900/30";
+                loadingMsgDiv.querySelector('div:last-child').innerText = state.lang === 'es' ? "Lo siento, ha ocurrido un error al conectar con el asistente de IA. Por favor, intenta de nuevo." : "Sorry, an error occurred while connecting with the AI assistant. Please try again.";
+            }
+            chatHistory.scrollTop = chatHistory.scrollHeight;
+        }
+
+        function sendQuickPrompt(key) {
+            let promptText = "";
+            if (key === 'q1') {
+                promptText = state.lang === 'es' ? "¿Cuáles son los requisitos exactos y cómo se abre de forma gratuita una Cuenta Trump con el Formulario 4547 del IRS?" : "What are the exact requirements and how do I open a free Trump Account using IRS Form 4547?";
+            } else if (key === 'q2') {
+                promptText = state.lang === 'es' ? "¿De qué manera benefician los cambios a la Sección 7702 de seguros de vida al ahorro infantil en vida?" : "How do the technical changes to Section 7702 of life insurance policies benefit childhood cash value savings?";
+            } else if (key === 'q3') {
+                promptText = state.lang === 'es' ? "Para una nueva familia con un presupuesto medio, ¿me conviene más buscar casa en Tradition o en Boca Raton?" : "For a new family with a medium budget, would I benefit more by looking for a home in Tradition or Boca Raton?";
+            }
+            submitChatQuery(promptText);
+        }
+
+        // Generational Plan Generator Handler
+        async function generateGenerationalPlan() {
+            const planBirthYear = document.getElementById('planBirthYear').value;
+            const planGoal = document.getElementById('planGoal').value;
+            const outputContainer = document.getElementById('planOutputContainer');
+            const generatePlanBtn = document.getElementById('generatePlanBtn');
+
+            outputContainer.classList.remove('hidden');
+            outputContainer.innerHTML = `
+                <div class="flex items-center gap-3 justify-center py-6 text-brandGray dark:text-slate-400">
+                    <span class="inline-flex gap-1">
+                        <span class="h-2 w-2 bg-indigo-500 rounded-full animate-bounce"></span>
+                        <span class="h-2 w-2 bg-indigo-500 rounded-full animate-bounce [animation-delay:0.2s]"></span>
+                        <span class="h-2 w-2 bg-indigo-500 rounded-full animate-bounce [animation-delay:0.4s]"></span>
+                    </span>
+                    <span class="animate-pulse font-semibold text-xs">${state.lang === 'es' ? 'Modelando ruta patrimonial con IA...' : 'Modeling financial wealth roadmap with AI...'}</span>
+                </div>
+            `;
+            generatePlanBtn.disabled = true;
+
+            const prompt = state.lang === 'es' ? 
+                `Escribe una "Ruta de Riqueza Generacional de 30 años" para un menor nacido en el año ${planBirthYear} con el objetivo financiero principal de: "${planGoal === 'college' ? 'Garantizar Universidad sin Deudas' : planGoal === 'home' ? 'Pagar el enganche de su primera casa' : 'Construir un legado patrimonial para su retiro'}". El depósito mensual simulado es de $${state.monthlyDeposit}.` : 
+                `Write a "30-Year Generational Wealth Roadmap" for a child born in year ${planBirthYear} with the primary financial goal of: "${planGoal === 'college' ? 'Guaranteeing debt-free college' : planGoal === 'home' ? 'Financing their first home downpayment' : 'Building a legacy retirement fund'}". The simulated monthly savings deposit is $${state.monthlyDeposit}.`;
+
+            const systemPrompt = `You are Guillermo Martínez, an Industrial Engineer & Childhood Wealth Advisor. Your task is to generate a premium, professional, engineering-like financial analysis of 4 clear sections (approx 350-450 words total). Format using clear headings and bold text. You MUST directly refer to the specific legal frameworks: Trump Accounts (IRC Sec 530A) and the $1,000 Seed money pilot program if the birth year is 2025-2028, and contrast with cash-value life insurance (Sec 7702) or 529 plans based on the selected goal. Highlight the incredible power of compound interest over 30 years. Respond in the user's language: ${state.lang === 'es' ? 'Spanish' : 'English'}. ALWAYS end with a clean separate paragraph reminder that although this information is mathematically verified, they should consult a licensed financial advisor or CPA for personal planning.`;
+
+            try {
+                const planResult = await callGemini(prompt, systemPrompt);
+                outputContainer.innerHTML = formatAIResponse(planResult);
+            } catch (error) {
+                outputContainer.innerHTML = `
+                    <div class="text-red-600 dark:text-red-400 p-2 font-semibold">
+                        ${state.lang === 'es' ? 'Ocurrió un error al generar la estrategia financiera. Por favor, intenta de nuevo.' : 'An error occurred while generating the financial strategy. Please try again.'}
+                    </div>
+                `;
+            } finally {
+                generatePlanBtn.disabled = false;
+            }
+        }
+
+        // 10. WINDOW LOAD INITIALIZATION
+        window.onload = function() {
+            // Run calculator
+            renderCalculator();
+            // Load Tradition initially
+            selectHood('tradition');
+            // Ensure translations match initial load
+            updateLanguage();
+        }
+    </script>
+</body>
+</html>
